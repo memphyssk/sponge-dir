@@ -1,0 +1,35 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "88888888-0000-0000-0000-000000000001",
+    "fromEntityId": "11111111-0000-0000-0000-000000000001",
+    "toEntityId": "11111111-0000-0000-0000-000000000001",
+    "relationshipType": "spawned",
+    "sourceArtifactKind": "decision",
+    "sourceArtifactId": "33333333-0000-0000-0000-000000000001",
+    "description": "CEO escalation decision spawned the brief-CEO task (TSK_1).",
+    "createdAt": "2026-05-09T10:06:00.000Z"
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "88888888-0000-0000-0000-000000000002",
+    "fromEntityId": "11111111-0000-0000-0000-000000000002",
+    "toEntityId": "11111111-0000-0000-0000-000000000002",
+    "relationshipType": "spawned",
+    "sourceArtifactKind": "decision",
+    "sourceArtifactId": "33333333-0000-0000-0000-000000000002",
+    "description": "CMO escalation decision spawned the intro-call task (TSK_3).",
+    "createdAt": "2026-05-10T14:06:00.000Z"
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "88888888-0000-0000-0000-000000000003",
+    "fromEntityId": "11111111-0000-0000-0000-000000000001",
+    "toEntityId": "11111111-0000-0000-0000-000000000002",
+    "relationshipType": "depends-on",
+    "sourceArtifactKind": "exhaust",
+    "sourceArtifactId": "66666666-0000-0000-0000-000000000001",
+    "description": "NovaBridge legal outcome depends on Meridian CMO relationship being activated (shared exec sponsor path).",
+    "createdAt": "2026-05-10T15:00:00.000Z"
+  }
+]

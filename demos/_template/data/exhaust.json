@@ -1,0 +1,28 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "e0000000-0000-0000-0000-000000000001",
+    "entityId": "a0000000-0000-0000-0000-000000000001",
+    "source": "email",
+    "sourceApp": "gmail",
+    "title": "Template Exhaust — replace with real artifact title",
+    "summary": "Describe what this artifact contains and why it is relevant to the entity. Replace with real customer-specific exhaust data.",
+    "participants": ["contact@customer.example.com", "rep@acme.example.com"],
+    "timestamp": "2026-01-02T09:00:00.000Z",
+    "sentiment": "neutral",
+    "tags": ["template", "example"]
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "e0000000-0000-0000-0000-000000000002",
+    "entityId": "a0000000-0000-0000-0000-000000000002",
+    "source": "chat",
+    "sourceApp": "slack",
+    "title": "Template Chat Artifact — replace with real artifact title",
+    "summary": "A Slack thread excerpt relevant to the entity. Replace with real customer-specific exhaust data.",
+    "participants": ["team-member@acme.example.com"],
+    "timestamp": "2026-01-02T10:00:00.000Z",
+    "sentiment": "positive",
+    "tags": ["template", "example"]
+  }
+]

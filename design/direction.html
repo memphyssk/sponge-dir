@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased text-zinc-900 bg-[#F9F9F8] min-h-[100dvh] overflow-y-scroll">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sponge Demo - Portfolio Overview</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700&display=swap" rel="stylesheet">
+
+    <!--
+    aesthetic_dna: B2B Operational Calm, High-Density Document Structure
+    ui_paradigm: Asymmetric Split-Screen Work-surface, Flat Minimalist Grid
+    palette_choice: Near-black monochrome, Zinc/Stone bases, low-saturation structural semantics (Sage/Rust/Ochre)
+    run_id: 98fd13e8-bb6a-4485-b91b-58b577ec2a72
+    -->
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Satoshi', 'sans-serif'],
+                    },
+                    colors: {
+                        zinc: {
+                            50: '#fafafa',
+                            100: '#f4f4f5',
+                            200: '#e4e4e7',
+                            300: '#d4d4d8',
+                            400: '#a1a1aa',
+                            500: '#71717a',
+                            600: '#52525b',
+                            700: '#3f3f46',
+                            800: '#27272a',
+                            900: '#18181b',
+                            950: '#09090b',
+                        },
+                        ui: {
+                            base: '#F9F9F8',
+                            surface: '#FFFFFF',
+                            border: '#E8E8E6',
+                            hover: '#F2F2F0'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #d4d4d8; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #a1a1aa; }
+
+        @keyframes cascadeUp {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-cascade > * {
+            opacity: 0;
+            animation: cascadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .animate-cascade > *:nth-child(1) { animation-delay: 0.05s; }
+        .animate-cascade > *:nth-child(2) { animation-delay: 0.10s; }
+        .animate-cascade > *:nth-child(3) { animation-delay: 0.15s; }
+        .animate-cascade > *:nth-child(4) { animation-delay: 0.20s; }
+        .animate-cascade > *:nth-child(5) { animation-delay: 0.25s; }
+        .animate-cascade > *:nth-child(6) { animation-delay: 0.30s; }
+        .animate-cascade > *:nth-child(7) { animation-delay: 0.35s; }
+        .animate-cascade > *:nth-child(8) { animation-delay: 0.40s; }
+        .animate-cascade > *:nth-child(9) { animation-delay: 0.45s; }
+
+        .exhaust-quote { font-variant-numeric: tabular-nums; }
+    </style>
+</head>
+<body class="selection:bg-zinc-200 selection:text-zinc-900">
+
+    <div class="max-w-[1536px] mx-auto min-h-[100dvh] flex flex-col px-6 md:px-10 py-8 lg:py-12">
+
+        <!-- HEADER BAND -->
+        <header class="flex items-center justify-between pb-6 border-b border-ui-border">
+            <div class="flex flex-col gap-1.5 cursor-default">
+                <h1 class="text-[22px] font-semibold tracking-tight text-zinc-900 leading-none">Portfolio</h1>
+                <p class="text-[13px] font-medium text-zinc-500">12 entities <span class="mx-1.5 opacity-50">·</span> synced 4 minutes ago from Slack, Gmail, HubSpot, Linear</p>
+            </div>
+            <div class="flex items-center gap-3">
+                <div class="h-8 w-8 rounded-full bg-zinc-200 overflow-hidden ring-1 ring-black/5">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=facearea&facepad=2.5&w=128&h=128&q=80" alt="Maya Chen Profile Picture" class="h-full w-full object-cover">
+                </div>
+            </div>
+        </header>
+
+        <!-- FILTER ROW -->
+        <div class="flex items-center justify-between py-5 mb-2 cursor-default">
+            <div class="flex items-center gap-6 text-[13.5px] font-medium">
+                <div class="flex items-center p-0.5 bg-ui-hover rounded-md ring-1 ring-inset ring-ui-border">
+                    <button class="px-3.5 py-1.5 rounded bg-ui-surface text-zinc-900 shadow-[0_1px_2px_rgba(0,0,0,0.03)] cursor-default transition-all">All</button>
+                    <button class="px-3.5 py-1.5 rounded text-zinc-500 hover:text-zinc-900 transition-colors">Active</button>
+                    <button class="px-3.5 py-1.5 rounded text-zinc-500 hover:text-zinc-900 transition-colors">Stalled</button>
+                    <button class="px-3.5 py-1.5 rounded text-zinc-500 hover:text-zinc-900 transition-colors">At-risk</button>
+                </div>
+
+                <div class="h-4 w-px bg-ui-border"></div>
+
+                <button class="flex items-center gap-1.5 text-zinc-600 hover:text-zinc-900 transition-colors">
+                    Owner
+                    <svg class="w-3.5 h-3.5 opacity-60" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+                </button>
+                <button class="flex items-center gap-1.5 text-zinc-600 hover:text-zinc-900 transition-colors">
+                    Recency
+                    <svg class="w-3.5 h-3.5 opacity-60" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+                </button>
+            </div>
+
+            <button class="text-zinc-400 hover:text-zinc-900 transition-colors" aria-label="Search entities">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- MAIN LAYOUT -->
+        <div class="flex flex-col xl:flex-row gap-12 lg:gap-16 flex-1 h-full relative">
+
+            <!-- LEFT COLUMN: ENTITY GRID (70%) -->
+            <main class="w-full xl:w-[72%]">
+                <div class="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-[18px] animate-cascade">
+
+                    <!-- DATA CARD 1 -->
+                    <div class="flex flex-col justify-between bg-ui-surface p-[22px] rounded-lg border border-ui-border self-stretch min-h-[160px] group transition-transform duration-200 active:scale-[0.99]">
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <h2 class="text-base font-semibold tracking-tight leading-tight text-zinc-900 pr-2">Cardinal Air Systems</h2>
+                                <span class="inline-flex items-center px-1.5 py-0.5 rounded-sm text-[11px] font-medium bg-red-50/80 text-red-700 ring-1 ring-inset ring-red-100 uppercase tracking-widest shrink-0">At-risk</span>
+                            </div>
+                            <p class="text-[13px] leading-relaxed text-zinc-600 italic exhaust-quote line-clamp-3">
+                                "We're behind on the EBITDA target for Q3, the integration synergies haven't landed yet"
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-3 border-t border-ui-border/50 flex items-center justify-between text-xs">
+                            <div class="flex items-center gap-2">
+                                <div class="h-4 w-4 bg-zinc-100 rounded-full flex items-center justify-center shrink-0">
+                                    <span class="text-[9px] font-semibold text-zinc-600 block leading-none">MC</span>
+                                </div>
+                                <span class="font-medium text-zinc-800">Maya Chen <span class="text-zinc-400 font-normal mx-0.5">·</span> <span class="text-zinc-500 font-normal">GM</span></span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="flex items-center gap-1.5 text-zinc-400">
+                                    <svg class="h-3 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0l8 6Z"></path><path d="m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10"></path></svg>
+                                    <span class="text-[11px] text-zinc-500">2h ago</span>
+                                </div>
+                                <div class="flex items-center gap-1 text-red-600/80">
+                                    <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" /></svg>
+                                    <span class="text-[11px] font-medium tracking-wide">slipping</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DATA CARD 2 -->
+                    <div class="flex flex-col justify-between bg-ui-surface p-[22px] rounded-lg border border-ui-border self-stretch min-h-[160px] group transition-transform duration-200 active:scale-[0.99]">
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <h2 class="text-base font-semibold tracking-tight leading-tight text-zinc-900 pr-2">Riverbend Mechanical</h2>
+                                <span class="inline-flex items-center px-1.5 py-0.5 rounded-sm text-[11px] font-medium bg-emerald-50/80 text-emerald-700 ring-1 ring-inset ring-emerald-100 uppercase tracking-widest shrink-0">Active</span>
+                            </div>
+                            <p class="text-[13px] leading-relaxed text-zinc-600 italic exhaust-quote line-clamp-3">
+                                "Two new commercial accounts onboarded this week, looking like a strong quarter"
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-3 border-t border-ui-border/50 flex items-center justify-between text-xs">
+                            <div class="flex items-center gap-2">
+                                <div class="h-4 w-4 bg-zinc-100 rounded-full flex items-center justify-center shrink-0">
+                                    <span class="text-[9px] font-semibold text-zinc-600 block leading-none">DP</span>
+                                </div>
+                                <span class="font-medium text-zinc-800">Devon Patel <span class="text-zinc-400 font-normal mx-0.5">·</span> <span class="text-zinc-500 font-normal">Lead</span></span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="flex items-center gap-1.5 text-zinc-400">
+                                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="10" y1="3" x2="14" y2="21" stroke-linecap="round" stroke-linejoin="round"/><line x1="10" y1="21" x2="14" y2="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 13h20" stroke-linecap="round" /><path d="M2 11h20" stroke-linecap="round" /></svg>
+                                    <span class="text-[11px] text-zinc-500">1d ago</span>
+                                </div>
+                                <div class="flex items-center gap-1 text-emerald-600/80">
+                                    <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19.5v-15m0 0l-6.75 6.75M12 4.5l6.75 6.75" /></svg>
+                                    <span class="text-[11px] font-medium tracking-wide">accelerating</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DATA CARD 3 -->
+                    <div class="flex flex-col justify-between bg-ui-surface p-[22px] rounded-lg border border-ui-border self-stretch min-h-[160px] group transition-transform duration-200 active:scale-[0.99] opacity-80">
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <h2 class="text-base font-semibold tracking-tight leading-tight text-zinc-900 pr-2 pb-0.5">Northridge Refrigeration</h2>
+                                <span class="inline-flex items-center px-1.5 py-0.5 rounded-sm text-[11px] font-medium bg-amber-50/80 text-amber-700 ring-1 ring-inset ring-amber-100/50 uppercase tracking-widest shrink-0">Stalled</span>
+                            </div>
+                            <p class="text-[13px] leading-relaxed text-zinc-400 italic exhaust-quote">
+                                (no activity in 12 days)
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-3 border-t border-ui-border/50 flex items-center justify-between text-xs">
+                            <div class="flex items-center gap-2">
+                                <div class="h-4 w-4 bg-zinc-100 rounded-full flex items-center justify-center shrink-0">
+                                    <span class="text-[9px] font-semibold text-zinc-600 block leading-none">AR</span>
+                                </div>
+                                <span class="font-medium text-zinc-800">Alex Rivera <span class="text-zinc-400 font-normal mx-0.5">·</span> <span class="text-zinc-500 font-normal">GM</span></span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="flex items-center gap-1.5 text-zinc-400">
+                                    <span class="text-[11px] text-zinc-400">—</span>
+                                </div>
+                                <div class="flex items-center gap-1 text-zinc-400">
+                                    <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" /></svg>
+                                    <span class="text-[11px] font-medium tracking-wide">stable</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DATA CARD 4 -->
+                    <div class="flex flex-col justify-between bg-ui-surface p-[22px] rounded-lg border border-ui-border self-stretch min-h-[160px] group transition-transform duration-200 active:scale-[0.99]">
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <h2 class="text-base font-semibold tracking-tight leading-tight text-zinc-900 pr-2">Bayou Boiler Works</h2>
+                                <span class="inline-flex items-center px-1.5 py-0.5 rounded-sm text-[11px] font-medium bg-emerald-50/80 text-emerald-700 ring-1 ring-inset ring-emerald-100 uppercase tracking-widest shrink-0">Active</span>
+                            </div>
+                            <p class="text-[13px] leading-relaxed text-zinc-600 italic exhaust-quote line-clamp-3">
+                                "Integration milestone hit — payroll system migrated successfully"
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-3 border-t border-ui-border/50 flex items-center justify-between text-xs">
+                            <div class="flex items-center gap-2">
+                                <div class="h-4 w-4 bg-zinc-100 rounded-full flex items-center justify-center shrink-0">
+                                    <span class="text-[9px] font-semibold text-zinc-600 block leading-none">SK</span>
+                                </div>
+                                <span class="font-medium text-zinc-800">Sarah Kim <span class="text-zinc-400 font-normal mx-0.5">·</span> <span class="text-zinc-500 font-normal">Lead</span></span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="flex items-center gap-1.5 text-zinc-400">
+                                    <svg class="h-3 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                                    <span class="text-[11px] text-zinc-500">3h ago</span>
+                                </div>
+                                <div class="flex items-center gap-1 text-emerald-600/80">
+                                    <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19.5v-15m0 0l-6.75 6.75M12 4.5l6.75 6.75" /></svg>
+                                    <span class="text-[11px] font-medium tracking-wide">accelerating</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DATA CARD 5 -->
+                    <div class="flex flex-col justify-between bg-ui-surface p-[22px] rounded-lg border border-ui-border self-stretch min-h-[160px] group transition-transform duration-200 active:scale-[0.99]">
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <h2 class="text-base font-semibold tracking-tight leading-tight text-zinc-900 pr-2">Iron Triangle HVAC</h2>
+                                <span class="inline-flex items-center px-1.5 py-0.5 rounded-sm text-[11px] font-medium bg-emerald-50/80 text-emerald-700 ring-1 ring-inset ring-emerald-100 uppercase tracking-widest shrink-0">Active</span>
+                            </div>
+                            <p class="text-[13px] leading-relaxed text-zinc-600 italic exhaust-quote line-clamp-3">
+                                "Renewed the top-3 customer for another 24 months"
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-3 border-t border-ui-border/50 flex items-center justify-between text-xs">
+                            <div class="flex items-center gap-2">
+                                <div class="h-4 w-4 bg-zinc-100 rounded-full flex items-center justify-center shrink-0">
+                                    <span class="text-[9px] font-semibold text-zinc-600 block leading-none">MH</span>
+                                </div>
+                                <span class="font-medium text-zinc-800">Marcus Holloway <span class="text-zinc-400 font-normal mx-0.5">·</span> <span class="text-zinc-500 font-normal">Partner</span></span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="flex items-center gap-1.5 text-zinc-400">
+                                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="1" x2="12" y2="9"/><line x1="23" y1="12" x2="15" y2="12"/><line x1="12" y1="23" x2="12" y2="15"/><line x1="1" y1="12" x2="9" y2="12"/></svg>
+                                    <span class="text-[11px] text-zinc-500">6h ago</span>
+                                </div>
+                                <div class="flex items-center gap-1 text-zinc-400">
+                                    <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" /></svg>
+                                    <span class="text-[11px] font-medium tracking-wide text-zinc-500">stable</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DATA CARD 6 -->
+                    <div class="flex flex-col justify-between bg-ui-surface p-[22px] rounded-lg border border-ui-border self-stretch min-h-[160px] group transition-transform duration-200 active:scale-[0.99]">
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <h2 class="text-base font-semibold tracking-tight leading-tight text-zinc-900 pr-2">Crescent Plumbing Group</h2>
+                                <span class="inline-flex items-center px-1.5 py-0.5 rounded-sm text-[11px] font-medium bg-red-50/80 text-red-700 ring-1 ring-inset ring-red-100 uppercase tracking-widest shrink-0">At-risk</span>
+                            </div>
+                            <p class="text-[13px] leading-relaxed text-zinc-600 italic exhaust-quote line-clamp-3">
+                                "Lost the regional manager position; we need to backfill before October"
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-3 border-t border-ui-border/50 flex items-center justify-between text-xs">
+                            <div class="flex items-center gap-2">
+                                <div class="h-4 w-4 bg-zinc-100 rounded-full flex items-center justify-center shrink-0">
+                                    <span class="text-[9px] font-semibold text-zinc-600 block leading-none">MC</span>
+                                </div>
+                                <span class="font-medium text-zinc-800">Maya Chen <span class="text-zinc-400 font-normal mx-0.5">·</span> <span class="text-zinc-500 font-normal">GM</span></span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="flex items-center gap-1.5 text-zinc-400">
+                                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="10" y1="3" x2="14" y2="21" stroke-linecap="round" stroke-linejoin="round"/><line x1="10" y1="21" x2="14" y2="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 13h20" stroke-linecap="round" /><path d="M2 11h20" stroke-linecap="round" /></svg>
+                                    <span class="text-[11px] text-zinc-500">4h ago</span>
+                                </div>
+                                <div class="flex items-center gap-1 text-red-600/80">
+                                    <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" /></svg>
+                                    <span class="text-[11px] font-medium tracking-wide">slipping</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DATA CARD 7 -->
+                    <div class="flex flex-col justify-between bg-ui-surface p-[22px] rounded-lg border border-ui-border self-stretch min-h-[160px] group transition-transform duration-200 active:scale-[0.99]">
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <h2 class="text-base font-semibold tracking-tight leading-tight text-zinc-900 pr-2">Magnolia Service Co.</h2>
+                                <span class="inline-flex items-center px-1.5 py-0.5 rounded-sm text-[11px] font-medium bg-emerald-50/80 text-emerald-700 ring-1 ring-inset ring-emerald-100 uppercase tracking-widest shrink-0">Active</span>
+                            </div>
+                            <p class="text-[13px] leading-relaxed text-zinc-600 italic exhaust-quote line-clamp-3">
+                                "Customer NPS hit 67 this month, up 11 points"
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-3 border-t border-ui-border/50 flex items-center justify-between text-xs">
+                            <div class="flex items-center gap-2">
+                                <div class="h-4 w-4 bg-zinc-100 rounded-full flex items-center justify-center shrink-0">
+                                    <span class="text-[9px] font-semibold text-zinc-600 block leading-none">DP</span>
+                                </div>
+                                <span class="font-medium text-zinc-800">Devon Patel <span class="text-zinc-400 font-normal mx-0.5">·</span> <span class="text-zinc-500 font-normal">Lead</span></span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="flex items-center gap-1.5 text-zinc-400">
+                                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="1" x2="12" y2="9"/><line x1="23" y1="12" x2="15" y2="12"/><line x1="12" y1="23" x2="12" y2="15"/><line x1="1" y1="12" x2="9" y2="12"/></svg>
+                                    <span class="text-[11px] text-zinc-500">1d ago</span>
+                                </div>
+                                <div class="flex items-center gap-1 text-emerald-600/80">
+                                    <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19.5v-15m0 0l-6.75 6.75M12 4.5l6.75 6.75" /></svg>
+                                    <span class="text-[11px] font-medium tracking-wide">accelerating</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DATA CARD 8 -->
+                    <div class="flex flex-col justify-between bg-ui-surface p-[22px] rounded-lg border border-ui-border self-stretch min-h-[160px] group transition-transform duration-200 active:scale-[0.99] opacity-80">
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <h2 class="text-base font-semibold tracking-tight leading-tight text-zinc-900 pr-2">Pacific Coast Controls</h2>
+                                <span class="inline-flex items-center px-1.5 py-0.5 rounded-sm text-[11px] font-medium bg-amber-50/80 text-amber-700 ring-1 ring-inset ring-amber-100/50 uppercase tracking-widest shrink-0">Stalled</span>
+                            </div>
+                            <p class="text-[13px] leading-relaxed text-zinc-600 italic exhaust-quote line-clamp-3">
+                                "Awaiting board decision on Q4 capital allocation"
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-3 border-t border-ui-border/50 flex items-center justify-between text-xs">
+                            <div class="flex items-center gap-2">
+                                <div class="h-4 w-4 bg-zinc-100 rounded-full flex items-center justify-center shrink-0">
+                                    <span class="text-[9px] font-semibold text-zinc-600 block leading-none">AR</span>
+                                </div>
+                                <span class="font-medium text-zinc-800">Alex Rivera <span class="text-zinc-400 font-normal mx-0.5">·</span> <span class="text-zinc-500 font-normal">Partner</span></span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="flex items-center gap-1.5 text-zinc-400">
+                                    <svg class="h-3 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0l8 6Z"></path><path d="m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10"></path></svg>
+                                    <span class="text-[11px] text-zinc-500">3d ago</span>
+                                </div>
+                                <div class="flex items-center gap-1 text-zinc-400">
+                                    <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" /></svg>
+                                    <span class="text-[11px] font-medium tracking-wide">stable</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DATA CARD 9 -->
+                    <div class="flex flex-col justify-between bg-ui-surface p-[22px] rounded-lg border border-ui-border self-stretch min-h-[160px] group transition-transform duration-200 active:scale-[0.99]">
+                        <div class="flex flex-col gap-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <h2 class="text-base font-semibold tracking-tight leading-tight text-zinc-900 pr-2 pb-0.5">Brightline Industrial</h2>
+                                <span class="inline-flex items-center px-1.5 py-0.5 rounded-sm text-[11px] font-medium bg-emerald-50/80 text-emerald-700 ring-1 ring-inset ring-emerald-100 uppercase tracking-widest shrink-0">Active</span>
+                            </div>
+                            <p class="text-[13px] leading-relaxed text-zinc-600 italic exhaust-quote line-clamp-3">
+                                "Pricing strategy finalized; rollout begins Monday"
+                            </p>
+                        </div>
+                        <div class="mt-5 pt-3 border-t border-ui-border/50 flex items-center justify-between text-xs">
+                            <div class="flex items-center gap-2">
+                                <div class="h-4 w-4 bg-zinc-100 rounded-full flex items-center justify-center shrink-0">
+                                    <span class="text-[9px] font-semibold text-zinc-600 block leading-none">SK</span>
+                                </div>
+                                <span class="font-medium text-zinc-800">Sarah Kim <span class="text-zinc-400 font-normal mx-0.5">·</span> <span class="text-zinc-500 font-normal">GM</span></span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="flex items-center gap-1.5 text-zinc-400">
+                                    <svg class="h-3 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                                    <span class="text-[11px] text-zinc-500">8h ago</span>
+                                </div>
+                                <div class="flex items-center gap-1 text-emerald-600/80">
+                                    <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19.5v-15m0 0l-6.75 6.75M12 4.5l6.75 6.75" /></svg>
+                                    <span class="text-[11px] font-medium tracking-wide">accelerating</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+
+            <!-- RIGHT COLUMN: SUMMARY PANEL (30%) -->
+            <aside class="w-full xl:w-[28%] shrink-0 flex flex-col gap-10 sticky top-[calc(theme(spacing.8)+72px)] self-start h-fit border-t xl:border-t-0 xl:border-l border-ui-border pt-8 xl:pt-0 xl:pl-10">
+
+                <!-- Counts Section -->
+                <div>
+                    <h3 class="text-xs font-semibold text-zinc-400 uppercase tracking-wider mb-4">Current state</h3>
+                    <ul class="flex flex-col gap-0 text-[13.5px]">
+                        <li class="flex items-center justify-between py-2 border-b border-ui-border/60">
+                            <span class="text-zinc-600">Total entities</span>
+                            <span class="font-semibold text-zinc-900 tabular-nums">12</span>
+                        </li>
+                        <li class="flex items-center justify-between py-2 border-b border-ui-border/60">
+                            <span class="text-zinc-600">Open risks</span>
+                            <span class="font-semibold text-zinc-900 tabular-nums">4</span>
+                        </li>
+                        <li class="flex items-center justify-between py-2 border-b border-ui-border/60">
+                            <span class="text-zinc-600">Pending decisions</span>
+                            <span class="font-semibold text-zinc-900 tabular-nums">7</span>
+                        </li>
+                        <li class="flex items-center justify-between py-2">
+                            <span class="text-zinc-600">In-flight tasks</span>
+                            <span class="font-semibold text-zinc-900 tabular-nums">23</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Activity Feed -->
+                <div>
+                    <h3 class="text-xs font-semibold text-zinc-400 uppercase tracking-wider mb-4">Recent activity</h3>
+                    <div class="flex flex-col gap-4 text-[13px] leading-snug">
+
+                        <div class="flex flex-col gap-1">
+                            <p class="text-zinc-800"><span class="font-medium text-zinc-900">Maya</span> routed risk <span class="mx-0.5 text-zinc-400">→</span> portfolio committee</p>
+                            <span class="text-[11px] text-zinc-400 font-medium tracking-wide">18m ago</span>
+                        </div>
+
+                        <div class="flex flex-col gap-1">
+                            <p class="text-zinc-800"><span class="font-medium text-zinc-900">Bayou</span> integration phase 2 kicked off</p>
+                            <span class="text-[11px] text-zinc-400 font-medium tracking-wide">1h ago</span>
+                        </div>
+
+                        <div class="flex flex-col gap-1">
+                            <p class="text-zinc-800">Decision recorded: <span class="font-medium text-zinc-900">Brightline</span> pricing approved</p>
+                            <span class="text-[11px] text-zinc-400 font-medium tracking-wide">3h ago</span>
+                        </div>
+
+                        <div class="flex flex-col gap-1">
+                            <p class="text-zinc-800">Risk surfaced: <span class="font-medium text-zinc-900 text-red-700/90">Crescent Plumbing</span> — regional manager loss</p>
+                            <span class="text-[11px] text-zinc-400 font-medium tracking-wide">4h ago</span>
+                        </div>
+
+                        <div class="flex flex-col gap-1">
+                            <p class="text-zinc-800"><span class="font-medium text-zinc-900">Iron Triangle</span> renewed top-3 customer</p>
+                            <span class="text-[11px] text-zinc-400 font-medium tracking-wide">6h ago</span>
+                        </div>
+
+                        <div class="flex flex-col gap-1">
+                            <p class="text-zinc-800"><span class="font-medium text-zinc-900 text-amber-700/90">Northridge</span> stalled — no activity in 12 days</p>
+                            <span class="text-[11px] text-zinc-400 font-medium tracking-wide">1d ago</span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </aside>
+        </div>
+    </div>
+</body>
+</html>

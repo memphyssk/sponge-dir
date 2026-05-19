@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risk Feed — Sponge Demo</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Satoshi', 'sans-serif'] },
+                    colors: { ops: { bg: '#F9F9F8', border: '#E8E8E6' } }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: theme('colors.ops.bg'); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        .segmented-active { box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05), 0 0 0 1px rgba(0,0,0,0.02); }
+        html { scrollbar-gutter: stable; }
+    </style>
+</head>
+<body class="text-zinc-900 min-h-[100dvh] flex flex-col pt-8 pb-20">
+    <div class="max-w-[1280px] w-full mx-auto px-6 xl:px-8">
+        <header class="flex items-start justify-between mb-8">
+            <div>
+                <h1 class="text-[22px] font-medium tracking-tight text-zinc-900 leading-none">Risks</h1>
+                <p class="text-[13px] text-zinc-500 mt-2 font-medium">4 open · 1 high · 2 medium · 1 low — <span class="font-normal text-zinc-400">last refresh 3 min ago</span></p>
+            </div>
+            <div class="w-8 h-8 rounded-full bg-white border border-ops-border flex items-center justify-center shrink-0">
+                <span class="text-[11px] font-semibold tracking-wider text-zinc-600">MC</span>
+            </div>
+        </header>
+        <div class="flex flex-wrap items-center justify-between mb-8 gap-4">
+            <div class="flex items-center gap-4">
+                <div class="flex items-center bg-zinc-100/60 p-1 rounded-md border border-ops-border/80">
+                    <button class="px-3 py-1 text-[13px] font-medium rounded-sm bg-white text-zinc-900 segmented-active transition-all">All</button>
+                    <button class="px-3 py-1 text-[13px] font-medium rounded-sm text-zinc-500 hover:text-zinc-700 transition-all">High</button>
+                    <button class="px-3 py-1 text-[13px] font-medium rounded-sm text-zinc-500 hover:text-zinc-700 transition-all">Medium</button>
+                    <button class="px-3 py-1 text-[13px] font-medium rounded-sm text-zinc-500 hover:text-zinc-700 transition-all">Low</button>
+                </div>
+                <div class="flex items-center gap-4 border-l border-ops-border pl-4">
+                    <button class="flex items-center gap-1.5 text-[13px] font-medium text-zinc-500 hover:text-zinc-800 transition-colors">Source<i class="ph-fill ph-caret-down text-[10px] text-zinc-400"></i></button>
+                    <button class="flex items-center gap-1.5 text-[13px] font-medium text-zinc-500 hover:text-zinc-800 transition-colors">Recency<i class="ph-fill ph-caret-down text-[10px] text-zinc-400"></i></button>
+                </div>
+            </div>
+            <button class="w-8 h-8 flex items-center justify-center text-zinc-400 hover:text-zinc-700 transition-colors"><i class="ph ph-magnifying-glass text-[15px]"></i></button>
+        </div>
+        <div class="grid grid-cols-1 xl:grid-cols-[72%_minmax(0,1fr)] gap-8 xl:gap-16 items-start">
+            <main class="flex flex-col gap-3">
+                <article class="group bg-white border border-ops-border rounded-lg p-[22px] flex items-start cursor-pointer hover:border-zinc-300 transition-colors">
+                    <div class="mt-[6px] shrink-0 mr-4"><div class="w-2 h-2 rounded-full bg-red-500"></div></div>
+                    <div class="flex-1 min-w-0">
+                        <div class="flex items-center gap-2 mb-2"><span class="text-[11px] font-semibold uppercase tracking-widest text-red-700">High</span><span class="text-zinc-300 text-[10px]">&bull;</span><h2 class="text-base font-semibold text-zinc-900 truncate">Cardinal Air Systems</h2></div>
+                        <p class="text-[13px] text-zinc-600 italic leading-relaxed mb-3 font-medium">"We're behind on the EBITDA target for Q3, the integration synergies haven't landed yet"</p>
+                        <div class="flex items-center gap-1.5 text-[11px] font-medium text-zinc-500"><i class="ph ph-envelope-simple text-[14px]"></i><span>Gmail thread "Q3 sync — Cardinal" · 2h ago</span><span class="text-zinc-300 mx-1">&bull;</span><span class="text-zinc-700">Maya Chen · GM</span></div>
+                    </div>
+                    <div class="shrink-0 ml-6 mt-1 flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity"><span class="text-[12px] font-semibold text-zinc-500 group-hover:text-zinc-900 transition-colors">Route to owner</span><i class="ph ph-caret-right text-[12px] text-zinc-400 group-hover:text-zinc-800"></i></div>
+                </article>
+                <article class="group bg-white border border-ops-border rounded-lg p-[22px] flex items-start cursor-pointer hover:border-zinc-300 transition-colors">
+                    <div class="mt-[6px] shrink-0 mr-4"><div class="w-2 h-2 rounded-full bg-red-500"></div></div>
+                    <div class="flex-1 min-w-0">
+                        <div class="flex items-center gap-2 mb-2"><span class="text-[11px] font-semibold uppercase tracking-widest text-red-700">High</span><span class="text-zinc-300 text-[10px]">&bull;</span><h2 class="text-base font-semibold text-zinc-900 truncate">Crescent Plumbing Group</h2></div>
+                        <p class="text-[13px] text-zinc-600 italic leading-relaxed mb-3 font-medium">"Lost the regional manager position; we need to backfill before October or the customer-renewal risk goes up"</p>
+                        <div class="flex items-center gap-1.5 text-[11px] font-medium text-zinc-500"><i class="ph ph-slack-logo text-[14px]"></i><span>Slack #crescent-leadership · 4h ago</span><span class="text-zinc-300 mx-1">&bull;</span><span class="text-zinc-700">Maya Chen · GM</span></div>
+                    </div>
+                    <div class="shrink-0 ml-6 mt-1 flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity"><span class="text-[12px] font-semibold text-zinc-500 group-hover:text-zinc-900 transition-colors">Route to owner</span><i class="ph ph-caret-right text-[12px] text-zinc-400 group-hover:text-zinc-800"></i></div>
+                </article>
+                <article class="group bg-white border border-ops-border rounded-lg p-[22px] flex items-start cursor-pointer hover:border-zinc-300 transition-colors">
+                    <div class="mt-[6px] shrink-0 mr-4"><div class="w-2 h-2 rounded-full bg-amber-500"></div></div>
+                    <div class="flex-1 min-w-0">
+                        <div class="flex items-center gap-2 mb-2"><span class="text-[11px] font-semibold uppercase tracking-widest text-amber-700">Medium</span><span class="text-zinc-300 text-[10px]">&bull;</span><h2 class="text-base font-semibold text-zinc-900 truncate">Northridge Refrigeration</h2></div>
+                        <p class="text-[13px] text-zinc-600 italic leading-relaxed mb-3 font-medium">"No activity in 12 days — last touch was a status update with no decisions or commitments"</p>
+                        <div class="flex items-center gap-1.5 text-[11px] font-medium text-zinc-500"><i class="ph ph-activity text-[14px]"></i><span>Silence detector · 1d ago</span><span class="text-zinc-300 mx-1">&bull;</span><span class="text-zinc-700">Alex Rivera · GM</span></div>
+                    </div>
+                    <div class="shrink-0 ml-6 mt-1 flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity"><span class="text-[12px] font-semibold text-zinc-500 group-hover:text-zinc-900 transition-colors">Route to owner</span><i class="ph ph-caret-right text-[12px] text-zinc-400 group-hover:text-zinc-800"></i></div>
+                </article>
+                <article class="group bg-white border border-ops-border rounded-lg p-[22px] flex items-start cursor-pointer hover:border-zinc-300 transition-colors">
+                    <div class="mt-[6px] shrink-0 mr-4"><div class="w-2 h-2 rounded-full bg-emerald-500"></div></div>
+                    <div class="flex-1 min-w-0">
+                        <div class="flex items-center gap-2 mb-2"><span class="text-[11px] font-semibold uppercase tracking-widest text-emerald-700">Low</span><span class="text-zinc-300 text-[10px]">&bull;</span><h2 class="text-base font-semibold text-zinc-900 truncate">Pacific Coast Controls</h2></div>
+                        <p class="text-[13px] text-zinc-600 italic leading-relaxed mb-3 font-medium">"Board decision on Q4 capital allocation is past expected response window — meeting was 12 days ago"</p>
+                        <div class="flex items-center gap-1.5 text-[11px] font-medium text-zinc-500"><i class="ph ph-calendar-blank text-[14px]"></i><span>Calendar inference + Gmail · 3d ago</span><span class="text-zinc-300 mx-1">&bull;</span><span class="text-zinc-700">Alex Rivera · Operating Partner</span></div>
+                    </div>
+                    <div class="shrink-0 ml-6 mt-1 flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity"><span class="text-[12px] font-semibold text-zinc-500 group-hover:text-zinc-900 transition-colors">Route to owner</span><i class="ph ph-caret-right text-[12px] text-zinc-400 group-hover:text-zinc-800"></i></div>
+                </article>
+            </main>
+            <aside class="flex flex-col gap-10 mt-2 xl:mt-0 pt-8 xl:pt-0 border-t xl:border-t-0 border-ops-border max-w-[340px]">
+                <section>
+                    <h3 class="text-[11px] uppercase tracking-widest font-semibold text-zinc-400 mb-4">By severity</h3>
+                    <ul class="flex flex-col">
+                        <li class="flex items-center justify-between py-2 border-b border-ops-border/60 last:border-0"><div class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-red-500"></div><span class="text-[13px] font-medium text-zinc-600">High</span></div><span class="text-[13px] font-semibold text-zinc-900">2</span></li>
+                        <li class="flex items-center justify-between py-2 border-b border-ops-border/60 last:border-0"><div class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-amber-500"></div><span class="text-[13px] font-medium text-zinc-600">Medium</span></div><span class="text-[13px] font-semibold text-zinc-900">1</span></li>
+                        <li class="flex items-center justify-between py-2 border-b border-ops-border/60 last:border-0"><div class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-emerald-500"></div><span class="text-[13px] font-medium text-zinc-600">Low</span></div><span class="text-[13px] font-semibold text-zinc-900">1</span></li>
+                    </ul>
+                </section>
+                <section>
+                    <h3 class="text-[11px] uppercase tracking-widest font-semibold text-zinc-400 mb-4">By source</h3>
+                    <ul class="flex flex-col">
+                        <li class="flex items-center justify-between py-2 border-b border-ops-border/60 last:border-0"><span class="text-[13px] font-medium text-zinc-600">Gmail</span><span class="text-[13px] font-semibold text-zinc-900">1</span></li>
+                        <li class="flex items-center justify-between py-2 border-b border-ops-border/60 last:border-0"><span class="text-[13px] font-medium text-zinc-600">Slack</span><span class="text-[13px] font-semibold text-zinc-900">1</span></li>
+                        <li class="flex items-center justify-between py-2 border-b border-ops-border/60 last:border-0"><span class="text-[13px] font-medium text-zinc-600">System-inferred</span><span class="text-[13px] font-semibold text-zinc-900">2</span></li>
+                    </ul>
+                </section>
+                <section>
+                    <h3 class="text-[11px] uppercase tracking-widest font-semibold text-zinc-400 mb-5">Recent routings</h3>
+                    <div class="flex flex-col gap-5 border-l-2 border-zinc-200/60 ml-1.5 pl-4 relative">
+                        <div class="relative"><div class="absolute -left-[23px] top-1.5 w-2 h-2 rounded-full bg-white border-[1.5px] border-zinc-300"></div><p class="text-[13px] font-medium text-zinc-700 leading-snug">Maya routed risk → portfolio committee</p><span class="block text-[11px] text-zinc-400 mt-1 font-medium">18m ago</span></div>
+                        <div class="relative"><div class="absolute -left-[23px] top-1.5 w-2 h-2 rounded-full bg-white border-[1.5px] border-zinc-300"></div><p class="text-[13px] font-medium text-zinc-700 leading-snug">Cardinal risk re-assigned to Operating Partner</p><span class="block text-[11px] text-zinc-400 mt-1 font-medium">1h ago</span></div>
+                        <div class="relative"><div class="absolute -left-[23px] top-1.5 w-2 h-2 rounded-full bg-white border-[1.5px] border-zinc-300"></div><p class="text-[13px] font-medium text-zinc-700 leading-snug">Northridge risk flagged for portfolio review</p><span class="block text-[11px] text-zinc-400 mt-1 font-medium">3h ago</span></div>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+pre-commit:
+  parallel: false
+  jobs:
+    - name: biome
+      glob: "*.{ts,tsx,css,js,jsx,json}"
+      run: pnpm exec biome check --no-errors-on-unmatched {staged_files}
+
+    - name: typecheck
+      run: pnpm exec tsc --noEmit

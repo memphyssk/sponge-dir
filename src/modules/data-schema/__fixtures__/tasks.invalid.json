@@ -1,0 +1,12 @@
+{
+  "__schemaVersion": 2,
+  "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+  "entityId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "title": "Task with invalid priority",
+  "description": "This fixture uses an invalid priority value.",
+  "status": "todo",
+  "priority": "urgent",
+  "createdAt": "2026-05-08T16:00:00.000Z",
+  "updatedAt": "2026-05-10T09:00:00.000Z",
+  "tags": []
+}

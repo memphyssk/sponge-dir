@@ -1,0 +1,91 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "33333333-0000-0000-0000-000000000001",
+    "entityId": "11111111-0000-0000-0000-000000000001",
+    "title": "Escalate NovaBridge legal block to CEO",
+    "rationale": "Partner freeze at outside counsel creates unacceptable risk to Q2 close. CEO relationship with NovaBridge board member is the fastest unblock path.",
+    "outcome": "approved",
+    "madeBy": "aaaaaaaa-0000-0000-0000-000000000001",
+    "madeAt": "2026-05-09T10:00:00.000Z",
+    "relatedTaskIds": ["44444444-0000-0000-0000-000000000001"],
+    "relatedRiskIds": ["22222222-0000-0000-0000-000000000001"],
+    "threadEntries": [
+      {
+        "id": "dddd0001-0000-0000-0000-000000000001",
+        "authorId": "aaaaaaaa-0000-0000-0000-000000000001",
+        "body": "Legal is stuck. We need the CEO to call in the relationship before month-end.",
+        "postedAt": "2026-05-09T09:45:00.000Z"
+      },
+      {
+        "id": "dddd0001-0000-0000-0000-000000000002",
+        "authorId": "aaaaaaaa-0000-0000-0000-000000000002",
+        "body": "Agreed. I'll prep a brief for the call.",
+        "postedAt": "2026-05-09T10:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "33333333-0000-0000-0000-000000000002",
+    "entityId": "11111111-0000-0000-0000-000000000002",
+    "title": "Route Meridian escalation to CMO",
+    "rationale": "Champion silence for 14 days signals champion-risk. Economic buyer (CMO) relationship needs to be activated to preserve the Q3 close timeline.",
+    "outcome": "approved",
+    "madeBy": "aaaaaaaa-0000-0000-0000-000000000002",
+    "madeAt": "2026-05-10T14:00:00.000Z",
+    "relatedTaskIds": ["44444444-0000-0000-0000-000000000003"],
+    "relatedRiskIds": ["22222222-0000-0000-0000-000000000002"],
+    "threadEntries": [
+      {
+        "id": "dddd0002-0000-0000-0000-000000000001",
+        "authorId": "aaaaaaaa-0000-0000-0000-000000000002",
+        "body": "VP Clinical Ops has gone dark. CMO is the fallback — routing there now.",
+        "postedAt": "2026-05-10T13:55:00.000Z"
+      }
+    ]
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "33333333-0000-0000-0000-000000000003",
+    "entityId": "11111111-0000-0000-0000-000000000004",
+    "title": "Approve Sunday-only migration plan",
+    "rationale": "IT freeze window limits migration to 4-hour Sunday slots. Staging plan approved to fit within the constraint with a 3-phase rollout.",
+    "outcome": "approved",
+    "madeBy": "aaaaaaaa-0000-0000-0000-000000000004",
+    "madeAt": "2026-05-07T15:00:00.000Z",
+    "relatedTaskIds": [
+      "44444444-0000-0000-0000-000000000005",
+      "44444444-0000-0000-0000-000000000006"
+    ],
+    "relatedRiskIds": ["22222222-0000-0000-0000-000000000004"],
+    "threadEntries": [
+      {
+        "id": "dddd0003-0000-0000-0000-000000000001",
+        "authorId": "aaaaaaaa-0000-0000-0000-000000000004",
+        "body": "3-phase rollout is the only option within the IT window. Approving.",
+        "postedAt": "2026-05-07T14:50:00.000Z"
+      }
+    ]
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "33333333-0000-0000-0000-000000000004",
+    "entityId": "11111111-0000-0000-0000-000000000003",
+    "title": "Pause Ironclad expansion scope pending exec sign-off",
+    "rationale": "No point advancing detailed design while MOU is blocked at exec level. Pause all billable work to preserve budget; resume on approval.",
+    "outcome": "deferred",
+    "madeBy": "aaaaaaaa-0000-0000-0000-000000000003",
+    "madeAt": "2026-04-01T09:00:00.000Z",
+    "relatedTaskIds": ["44444444-0000-0000-0000-000000000007"],
+    "relatedRiskIds": ["22222222-0000-0000-0000-000000000003"],
+    "threadEntries": [
+      {
+        "id": "dddd0004-0000-0000-0000-000000000001",
+        "authorId": "aaaaaaaa-0000-0000-0000-000000000003",
+        "body": "Pausing scope work. Will revisit when MOU clears the exec queue.",
+        "postedAt": "2026-04-01T09:00:00.000Z"
+      }
+    ]
+  }
+]

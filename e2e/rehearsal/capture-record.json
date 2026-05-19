@@ -1,0 +1,200 @@
+{
+  "sweepDate": "2026-05-17T10:10:25.151Z",
+  "sweepcustomers": [
+    "goautonomous",
+    "zinco",
+    "gostalabs"
+  ],
+  "captures": [
+    {
+      "customer": "goautonomous",
+      "scene": "launcher",
+      "route": "/",
+      "screenshotPath": "/root/sponge/e2e/rehearsal/baselines/goautonomous/launcher.png",
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "renderVerdict": "PASS",
+      "flow2Defects": [
+        "none"
+      ]
+    },
+    {
+      "customer": "goautonomous",
+      "scene": "portfolio",
+      "route": "/portfolio",
+      "screenshotPath": "/root/sponge/e2e/rehearsal/baselines/goautonomous/portfolio.png",
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "renderVerdict": "PASS",
+      "flow2Defects": [
+        "none"
+      ]
+    },
+    {
+      "customer": "goautonomous",
+      "scene": "risks",
+      "route": "/risks",
+      "screenshotPath": "/root/sponge/e2e/rehearsal/baselines/goautonomous/risks.png",
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "renderVerdict": "PASS",
+      "flow2Defects": [
+        "none"
+      ]
+    },
+    {
+      "customer": "goautonomous",
+      "scene": "processes",
+      "route": "/processes",
+      "screenshotPath": "/root/sponge/e2e/rehearsal/baselines/goautonomous/processes.png",
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "renderVerdict": "PASS",
+      "flow2Defects": [
+        "none"
+      ]
+    },
+    {
+      "customer": "zinco",
+      "scene": "launcher",
+      "route": "/",
+      "screenshotPath": "/root/sponge/e2e/rehearsal/baselines/zinco/launcher.png",
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "renderVerdict": "PASS",
+      "flow2Defects": [
+        "none"
+      ]
+    },
+    {
+      "customer": "zinco",
+      "scene": "tasks",
+      "route": "/tasks",
+      "screenshotPath": "/root/sponge/e2e/rehearsal/baselines/zinco/tasks.png",
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "renderVerdict": "PASS",
+      "flow2Defects": [
+        "none"
+      ]
+    },
+    {
+      "customer": "zinco",
+      "scene": "agents",
+      "route": "/agents",
+      "screenshotPath": "/root/sponge/e2e/rehearsal/baselines/zinco/agents.png",
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "renderVerdict": "PASS",
+      "flow2Defects": [
+        "none"
+      ]
+    },
+    {
+      "customer": "zinco",
+      "scene": "processes",
+      "route": "/processes",
+      "screenshotPath": "/root/sponge/e2e/rehearsal/baselines/zinco/processes.png",
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "renderVerdict": "PASS",
+      "flow2Defects": [
+        "none"
+      ]
+    },
+    {
+      "customer": "gostalabs",
+      "scene": "launcher",
+      "route": "/",
+      "screenshotPath": "/root/sponge/e2e/rehearsal/baselines/gostalabs/launcher.png",
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "renderVerdict": "PASS",
+      "flow2Defects": [
+        "none"
+      ]
+    },
+    {
+      "customer": "gostalabs",
+      "scene": "portfolio",
+      "route": "/portfolio",
+      "screenshotPath": "/root/sponge/e2e/rehearsal/baselines/gostalabs/portfolio.png",
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "renderVerdict": "PASS",
+      "flow2Defects": [
+        "none"
+      ]
+    },
+    {
+      "customer": "gostalabs",
+      "scene": "risks",
+      "route": "/risks",
+      "screenshotPath": "/root/sponge/e2e/rehearsal/baselines/gostalabs/risks.png",
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "renderVerdict": "PASS",
+      "flow2Defects": [
+        "none"
+      ]
+    },
+    {
+      "customer": "gostalabs",
+      "scene": "agents",
+      "route": "/agents",
+      "screenshotPath": "/root/sponge/e2e/rehearsal/baselines/gostalabs/agents.png",
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "pageErrors": [],
+      "renderVerdict": "PASS",
+      "flow2Defects": [
+        "none"
+      ]
+    }
+  ],
+  "mechanicalVerdict": {
+    "verdict": "MECHANICAL-PASS",
+    "detail": "MECHANICAL-PASS — all 3 customers × curated scenes: demo boots HTTP 200, scenes render substantively, no console-fatal errors, no broken navigation, no page-error. Corroborates wave-10 T-9 (9/9 scenes + 3 Launchers clean).",
+    "unexercisedSurface": "UNEXERCISED SURFACE (PRODUCT-PRINCIPLES r2, WD-W11-2): live-Gemini-synthesis content quality is NOT exercised in-env. No synthesis provider is available in this environment; the entity/exhaust content was frozen at W1 from a captured generic fixture. The mechanical verdict above covers ONLY: demo-boot / HTTP-200 / scene-render-substantive / console-fatal-absent / navigation-transitions. Content credibility (whether entities and exhaust match the prospect's actual business domain) is NOT validated by this mechanical sweep."
+  },
+  "contentCredibilityGap": {
+    "defectClass": "CONTENT-CREDIBILITY-GAP / CAPTURED-GENERIC-FIXTURE",
+    "severity": "presenter-safety-blocking for real sales calls",
+    "bet2Signal": "FALSIFIER-TRIGGERED (3/3 substantive cleanup required)",
+    "affectedCustomers": [
+      "goautonomous",
+      "zinco",
+      "gostalabs"
+    ],
+    "identicalEntities": {
+      "goautonomous": [
+        "Northfield Ops (account)",
+        "Clearway Group (project)",
+        "Vantage Partners (deal)"
+      ],
+      "zinco": [
+        "Northfield Ops (deal)",
+        "Clearway Group (deal)"
+      ],
+      "gostalabs": [
+        "Northfield Ops (deal)",
+        "Clearway Group (deal)"
+      ]
+    },
+    "identicalExhaustSummary": "Activity update logged for this entity.",
+    "rootCause": "No live Gemini synthesis provider in-env; synthesis step ran on captured generic fixture.",
+    "fixPath": "Live-provider synthesis run per prospect (not per-demo manual cleanup). This is the true Bet-2 test — recommended immediate-next milestone.",
+    "distinctFromMechanical": true
+  }
+}

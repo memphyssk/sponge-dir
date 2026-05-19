@@ -1,0 +1,80 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "66666666-0000-0000-0000-000000000001",
+    "entityId": "11111111-0000-0000-0000-000000000001",
+    "source": "email",
+    "sourceApp": "gmail",
+    "title": "NovaBridge legal counsel OOO notification",
+    "summary": "Auto-reply from NovaBridge counsel: partner OOO, firm freeze on new matters until end of May. All contract review suspended.",
+    "participants": ["counsel@novabridge-law.com", "alice@sponge.so"],
+    "timestamp": "2026-05-08T11:30:00.000Z",
+    "sentiment": "negative",
+    "tags": ["legal", "blocker"]
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "66666666-0000-0000-0000-000000000002",
+    "entityId": "11111111-0000-0000-0000-000000000002",
+    "source": "chat",
+    "sourceApp": "slack",
+    "title": "Internal: Meridian champion follow-up overdue",
+    "summary": "Sponge risk-detector flagged 14-day silence from VP Clinical Ops. Three follow-up messages sent via email and LinkedIn; zero response.",
+    "participants": ["ben@sponge.so"],
+    "timestamp": "2026-05-06T09:00:00.000Z",
+    "sentiment": "negative",
+    "tags": ["champion-risk", "silence"]
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "66666666-0000-0000-0000-000000000003",
+    "entityId": "11111111-0000-0000-0000-000000000003",
+    "source": "email",
+    "sourceApp": "gmail",
+    "title": "Ironclad: MOU approval still pending — exec update",
+    "summary": "Email from Ironclad project sponsor confirming MOU is still in exec review queue. No timeline given. Project on hold.",
+    "participants": ["sponsor@ironclad.energy", "carmen@sponge.so"],
+    "timestamp": "2026-04-28T14:00:00.000Z",
+    "sentiment": "neutral",
+    "tags": ["mou", "stalled", "exec"]
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "66666666-0000-0000-0000-000000000004",
+    "entityId": "11111111-0000-0000-0000-000000000005",
+    "source": "tracker",
+    "sourceApp": "linear",
+    "title": "PulseSync API integration — 7 of 9 tasks complete",
+    "summary": "Linear tracker: PulseSync engineering team closed 7 of 9 onboarding integration tasks. Remaining: webhooks config + production smoke-test.",
+    "participants": ["eng@pulsesync.io", "alice@sponge.so"],
+    "timestamp": "2026-05-13T15:00:00.000Z",
+    "sentiment": "positive",
+    "tags": ["onboarding", "progress"]
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "66666666-0000-0000-0000-000000000005",
+    "entityId": "11111111-0000-0000-0000-000000000004",
+    "source": "crm",
+    "sourceApp": "hubspot",
+    "title": "Zenflow CRM rollout — HubSpot sync validated",
+    "summary": "HubSpot integration confirmed for Zenflow rollout. Deal stage field mapping tested; 98% field accuracy on test dataset.",
+    "participants": ["darius@sponge.so", "it@zenflow.co"],
+    "timestamp": "2026-05-10T11:00:00.000Z",
+    "sentiment": "positive",
+    "tags": ["crm", "integration", "validated"]
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "66666666-0000-0000-0000-000000000006",
+    "entityId": "11111111-0000-0000-0000-000000000006",
+    "source": "call",
+    "sourceApp": "zoom",
+    "title": "Archon LP concentration review call",
+    "summary": "Quarterly LP call surfaced concentration concern: lead LP at 35% asks about dilution timeline. Fund team committed to Q3 diversification plan.",
+    "participants": ["lead-lp@archoncapital.com", "carmen@sponge.so"],
+    "timestamp": "2026-04-14T16:00:00.000Z",
+    "sentiment": "neutral",
+    "tags": ["lp-relations", "concentration"]
+  }
+]

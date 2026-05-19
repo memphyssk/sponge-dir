@@ -1,0 +1,14 @@
+{
+  "__schemaVersion": 2,
+  "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+  "entityId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "source": "call",
+  "sourceApp": "zoom",
+  "title": "Discovery call with VP Engineering",
+  "summary": "Discussed integration requirements and timeline. Strong fit on data-lineage use case. Follow-up with technical deep-dive requested.",
+  "participants": ["alice@goautonomous.io", "bob@sponge.so"],
+  "timestamp": "2026-05-08T15:00:00.000Z",
+  "url": "https://fireflies.ai/view/goauto-discovery-052026",
+  "sentiment": "positive",
+  "tags": ["discovery", "technical-fit"]
+}

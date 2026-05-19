@@ -1,0 +1,98 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# Sponge Demo is frontend-only (Vite + React + TS strict + Tailwind + shadcn/ui).
+# No backend / DB / Redis services — no Postgres/Redis service containers.
+# No deploy job (per command-center/principles/CI-PRINCIPLES.md deploy_targets: []).
+# 5 parallel jobs per command-center/dev/architecture/devops.md.
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v3
+        with: { version: 9 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run lint
+
+  typecheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v3
+        with: { version: 9 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run typecheck
+
+  test-unit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v3
+        with: { version: 9 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run test
+
+  test-e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v3
+        with: { version: 9 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm run test:e2e
+
+  validate-configs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v3
+        with: { version: 9 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run validate-configs
+
+  check-vendored-schema-drift:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # Additive 6th job — does NOT replace or modify any of the 5 required checks above.
+    # BUILD-PRINCIPLES r1: compare script uses raw /usr/bin/grep + /usr/bin/diff
+    # (absolute paths) so no PATH alias or shell wrapper can false-clean a drift read.
+    # AC-4.9-2: drift → non-zero exit + clear message. AC-4.9-3: absent → fail-loud.
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v3
+        with: { version: 9 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - name: Verify raw tooling binaries exist (BUILD-PRINCIPLES r1)
+        run: |
+          test -x /usr/bin/grep || { echo "ERROR: /usr/bin/grep not found"; exit 1; }
+          test -x /usr/bin/diff || { echo "ERROR: /usr/bin/diff not found"; exit 1; }
+      - name: Check vendored data-schema type surface for drift
+        run: DRIFT_CHECK_CLI=1 node --import tsx/esm src/modules/data-schema-vendor/compare.ts

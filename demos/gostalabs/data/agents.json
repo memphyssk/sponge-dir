@@ -1,0 +1,18 @@
+[
+  {
+    "__schemaVersion": 2,
+    "config": {
+      "slug": "gostalabs"
+    },
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "description": "Monitors all entities in the gostalabs portfolio for stalls, risk signals, and momentum changes.",
+    "id": "fc76653c-9144-4623-1e58-b45efeb45845",
+    "name": "gostalabs portfolio monitor",
+    "role": "monitor",
+    "status": "active",
+    "watchedEntityIds": [
+      "cc001111-1111-1111-1111-111111111111",
+      "cc002222-2222-2222-2222-222222222222"
+    ]
+  }
+]

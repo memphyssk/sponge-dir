@@ -1,0 +1,24 @@
+{
+  "__configVersion": 1,
+  "customerName": "Gosta Labs",
+  "framingLine": "Here's what Sponge looks like for Gosta Labs",
+  "icpShape": "A-rollup",
+  "scenes": [
+    {
+      "blurb": "A live cross-entity picture of every portfolio companies Gosta Labs is operating, surfaced from existing exhaust — no manual entry.",
+      "id": "portfolio",
+      "title": "Gosta Labs's portfolio at a glance"
+    },
+    {
+      "blurb": "Risks forming on Gosta Labs's portfolio companies that haven't hit the forecast yet — surfaced from chats, emails, and signals.",
+      "id": "risks",
+      "title": "Risks before they reach Gosta Labs's forecast"
+    },
+    {
+      "blurb": "Dispatch specialised agents across Gosta Labs's portfolio companies to detect stalls, summarize momentum, and route tasks automatically.",
+      "id": "agents",
+      "title": "Agents working across Gosta Labs's entities"
+    }
+  ],
+  "slug": "gostalabs"
+}

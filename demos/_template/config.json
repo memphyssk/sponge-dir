@@ -1,0 +1,24 @@
+{
+  "__configVersion": 1,
+  "customerName": "Acme Corp",
+  "framingLine": "Here's what Sponge looks like for acme.example.com",
+  "scenes": [
+    {
+      "id": "portfolio",
+      "title": "Your portfolio at a glance",
+      "blurb": "A live cross-entity picture of every account your team is operating, surfaced from existing exhaust — no manual entry."
+    },
+    {
+      "id": "risks",
+      "title": "Risks before they hit the forecast",
+      "blurb": "Risks forming on deals and accounts that haven't hit your CRM yet — surfaced from chats, emails, and signals."
+    },
+    {
+      "id": "agents",
+      "title": "Agents working across your entities",
+      "blurb": "Dispatch specialised agents across entities to detect stalls, summarize momentum, and route tasks automatically."
+    }
+  ],
+  "icpShape": "A-rollup",
+  "slug": "_template"
+}

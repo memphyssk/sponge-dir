@@ -1,0 +1,11 @@
+{
+  "__schemaVersion": 2,
+  "id": "b8c9d0e1-f2a3-4567-1234-678901234567",
+  "name": "Agent with invalid role",
+  "description": "This agent has an invalid role value not in the enum.",
+  "role": "orchestrator",
+  "status": "active",
+  "watchedEntityIds": [],
+  "config": {},
+  "createdAt": "2026-02-01T09:00:00.000Z"
+}

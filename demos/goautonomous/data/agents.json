@@ -1,0 +1,19 @@
+[
+  {
+    "__schemaVersion": 2,
+    "config": {
+      "slug": "goautonomous"
+    },
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "description": "Monitors all entities in the goautonomous portfolio for stalls, risk signals, and momentum changes.",
+    "id": "15b38132-3db0-4592-7ff0-a5b6094529be",
+    "name": "goautonomous portfolio monitor",
+    "role": "monitor",
+    "status": "active",
+    "watchedEntityIds": [
+      "aa000001-1111-4111-8111-111111111111",
+      "aa000002-2222-4222-8222-222222222222",
+      "aa000003-3333-4333-8333-333333333333"
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "ac000000-0000-0000-0000-000000000001",
+    "fromEntityId": "a0000000-0000-0000-0000-000000000001",
+    "toEntityId": "a0000000-0000-0000-0000-000000000002",
+    "relationshipType": "spawned",
+    "sourceArtifactKind": "decision",
+    "sourceArtifactId": "d0000000-0000-0000-0000-000000000001",
+    "description": "Template lineage edge — replace with real causal relationship description.",
+    "createdAt": "2026-01-03T00:00:00.000Z"
+  }
+]

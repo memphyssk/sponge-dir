@@ -1,0 +1,28 @@
+[
+  {
+    "__schemaVersion": 2,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "id": "cc001111-1111-1111-1111-111111111111",
+    "metadata": {},
+    "name": "Northfield Ops",
+    "ownerId": "cc000001-0001-0001-0001-000000000001",
+    "status": "active",
+    "tags": [],
+    "trajectory": "accelerating",
+    "type": "deal",
+    "updatedAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "__schemaVersion": 2,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "id": "cc002222-2222-2222-2222-222222222222",
+    "metadata": {},
+    "name": "Clearway Group",
+    "ownerId": "cc000002-0002-0002-0002-000000000002",
+    "status": "active",
+    "tags": [],
+    "trajectory": "stable",
+    "type": "deal",
+    "updatedAt": "2026-01-16T00:00:00.000Z"
+  }
+]

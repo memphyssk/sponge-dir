@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/demos/:slug/config.json",
+      "destination": "/demos/:slug/config.json"
+    },
+    {
+      "source": "/demos/:slug/data/:file",
+      "destination": "/demos/:slug/data/:file"
+    },
+    { "source": "/api/telemetry", "destination": "/api/telemetry" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Sponge-Probe",
+          "value": "structural-compat-ok"
+        }
+      ]
+    },
+    {
+      "source": "/demos/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "__schemaVersion": 2,
+  "id": "a7b8c9d0-e1f2-3456-0123-567890123456",
+  "name": "Playbook with invalid step order",
+  "description": "A step has a negative order value, which violates the nonnegative constraint.",
+  "applicableEntityTypes": ["deal"],
+  "steps": [
+    {
+      "order": -1,
+      "title": "Step with negative order",
+      "description": "This step has an invalid negative order.",
+      "ownerRole": "ae"
+    }
+  ],
+  "tags": [],
+  "createdAt": "2026-03-01T09:00:00.000Z",
+  "updatedAt": "2026-05-01T09:00:00.000Z"
+}

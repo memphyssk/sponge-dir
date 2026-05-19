@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sponge Demo - Agent Dispatch</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400,300&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script>
+        tailwind.config = { theme: { extend: { fontFamily: { sans: ['Satoshi', 'sans-serif'] }, colors: { canvas: '#F9F9F8', surface: '#FFFFFF', subtle: '#E8E8E6' } } } }
+    </script>
+    <style>
+        :root { --ease-spring: cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        body { background-color: theme('colors.canvas'); color: theme('colors.zinc.900'); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        ::selection { background-color: theme('colors.zinc.200'); color: theme('colors.zinc.900'); }
+        @keyframes subtle-pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.6; transform: scale(0.95); } }
+        .animate-live-dot { animation: subtle-pulse 3s ease-in-out infinite; }
+        @keyframes progress-shimmer { 0% { transform: translateX(-100%); } 100% { transform: translateX(200%); } }
+        .progress-bar-live::after { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent); animation: progress-shimmer 2.5s infinite ease-in-out; }
+        .pressable { transition: transform 0.15s var(--ease-spring), background-color 0.15s ease; }
+        .pressable:active { transform: scale(0.98) translateY(1px); }
+    </style>
+</head>
+<body class="min-h-[100dvh] flex flex-col">
+    <div class="max-w-[1280px] w-full mx-auto px-6 md:px-10 py-8 lg:py-12 flex-1 flex flex-col">
+        <header class="flex items-end justify-between border-b border-subtle pb-6 mb-8 lg:mb-10 w-full">
+            <div class="flex flex-col gap-1.5">
+                <h1 class="text-2xl md:text-[28px] font-semibold tracking-tight text-zinc-900 leading-none">Dispatch agent</h1>
+                <p class="text-[13px] md:text-sm font-medium text-zinc-500 tabular-nums">3 in-flight <span class="mx-1 text-zinc-300">·</span> 12 completed today <span class="mx-1 text-zinc-300">·</span> last result 4m ago</p>
+            </div>
+            <button class="w-9 h-9 rounded-full bg-surface border border-subtle flex items-center justify-center text-[13px] font-bold text-zinc-700 hover:border-zinc-300 hover:bg-zinc-50 transition-colors pressable">MC</button>
+        </header>
+        <main class="grid grid-cols-1 lg:grid-cols-[1fr_360px] xl:grid-cols-[1fr_400px] gap-10 lg:gap-16 xl:gap-24 flex-1">
+            <section class="flex flex-col gap-8 lg:gap-10">
+                <div class="flex flex-col gap-3 group">
+                    <label class="text-[11px] font-bold text-zinc-500 uppercase tracking-widest">Agent type</label>
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <button class="px-4 py-2.5 bg-zinc-900 text-white rounded-[6px] text-[13px] font-medium tracking-wide pressable shadow-[0_1px_2px_rgba(0,0,0,0.05)]">Research</button>
+                        <button class="px-4 py-2.5 bg-surface text-zinc-700 border border-subtle rounded-[6px] text-[13px] font-medium tracking-wide hover:border-zinc-300 hover:text-zinc-900 transition-all pressable">Drafting</button>
+                        <button class="px-4 py-2.5 bg-surface text-zinc-700 border border-subtle rounded-[6px] text-[13px] font-medium tracking-wide hover:border-zinc-300 hover:text-zinc-900 transition-all pressable">Follow-up</button>
+                        <button class="px-4 py-2.5 bg-surface text-zinc-700 border border-subtle rounded-[6px] text-[13px] font-medium tracking-wide hover:border-zinc-300 hover:text-zinc-900 transition-all pressable">Data pull</button>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <label class="text-[11px] font-bold text-zinc-500 uppercase tracking-widest">Task description</label>
+                    <textarea class="w-full bg-surface border border-subtle rounded-lg p-5 min-h-[160px] text-[15px] leading-relaxed text-zinc-900 resize-none hover:border-zinc-300 focus:outline-none focus:border-zinc-500 transition-all shadow-[0_1px_2px_rgba(0,0,0,0.02)]" spellcheck="false">Research the regional manager candidate market for HVAC commercial in the Southeast — surface 5 candidates with comp expectations, and pull recent moves from the top 3 competitors.</textarea>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div class="flex flex-col gap-3">
+                        <label class="text-[11px] font-bold text-zinc-500 uppercase tracking-widest">Entity link</label>
+                        <button class="w-full bg-surface border border-subtle rounded-lg h-[46px] px-4 flex items-center justify-between hover:border-zinc-300 transition-all pressable text-left"><span class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-red-500"></span><span class="text-[14px] font-medium text-zinc-900 truncate">Crescent Plumbing Group</span></span><i class="ph ph-caret-down text-zinc-400"></i></button>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                        <label class="text-[11px] font-bold text-zinc-500 uppercase tracking-widest">Output destination</label>
+                        <button class="w-full bg-surface border border-subtle rounded-lg h-[46px] px-4 flex items-center justify-between hover:border-zinc-300 transition-all pressable text-left"><span class="flex items-center gap-2.5"><i class="ph ph-tray text-[16px] text-zinc-500"></i><span class="text-[14px] font-medium text-zinc-900 truncate">Maya's inbox + Entity thread</span></span><i class="ph ph-caret-down text-zinc-400"></i></button>
+                    </div>
+                </div>
+                <div class="mt-auto pt-8 border-t border-subtle flex items-center justify-end gap-4">
+                    <button class="px-5 py-2.5 rounded-[6px] text-[14px] font-medium text-zinc-500 hover:text-zinc-900 transition-colors pressable">Save draft</button>
+                    <button class="px-7 py-[11px] bg-zinc-900 text-white rounded-[6px] text-[14px] font-medium hover:bg-zinc-800 transition-colors pressable shadow-sm">Dispatch agent</button>
+                </div>
+            </section>
+            <aside class="flex flex-col gap-10 mt-8 lg:mt-0">
+                <div class="flex flex-col gap-4">
+                    <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-live-dot"></span><h3 class="text-[11px] font-bold text-zinc-400 uppercase tracking-widest">In flight</h3></div>
+                    <div class="flex flex-col gap-3">
+                        <div class="bg-surface border border-subtle rounded-lg p-4 flex flex-col gap-3.5"><div class="flex flex-col gap-1"><span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Research</span><p class="text-[13px] font-medium text-zinc-800 leading-snug">Searching regional manager candidates — HVAC Southeast</p></div><div class="flex flex-col gap-2"><div class="w-full h-1 bg-zinc-100 rounded-full overflow-hidden"><div class="h-full bg-zinc-800 rounded-full w-[60%] relative overflow-hidden progress-bar-live"></div></div><span class="text-[11px] font-medium text-zinc-400 tabular-nums text-right">~2m remaining</span></div></div>
+                        <div class="bg-surface border border-subtle rounded-lg p-4 flex flex-col gap-3.5"><div class="flex flex-col gap-1"><span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Follow-up</span><p class="text-[13px] font-medium text-zinc-800 leading-snug">Drafting renewal-letter reminder for Iron Triangle top-3 customer</p></div><div class="flex flex-col gap-2"><div class="w-full h-1 bg-zinc-100 rounded-full overflow-hidden"><div class="h-full bg-zinc-800 rounded-full w-[35%] relative overflow-hidden progress-bar-live"></div></div><span class="text-[11px] font-medium text-zinc-400 tabular-nums text-right">~5m remaining</span></div></div>
+                        <div class="bg-surface border border-subtle rounded-lg p-4 flex flex-col gap-3.5"><div class="flex flex-col gap-1"><span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Data-pull</span><p class="text-[13px] font-medium text-zinc-800 leading-snug">Pulling Q3 EBITDA actuals from finance dashboard for Cardinal</p></div><div class="flex flex-col gap-2"><div class="w-full h-1 bg-zinc-100 rounded-full overflow-hidden"><div class="h-full bg-zinc-800 rounded-full w-[80%] relative overflow-hidden progress-bar-live"></div></div><span class="text-[11px] font-medium text-zinc-400 tabular-nums text-right">~1m remaining</span></div></div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-4 mt-2">
+                    <h3 class="text-[11px] font-bold text-zinc-400 uppercase tracking-widest mb-1">Recently completed</h3>
+                    <div class="flex flex-col gap-2.5">
+                        <div class="bg-surface border border-subtle rounded-lg p-4 flex items-start gap-3"><div class="flex-1 flex flex-col gap-1"><span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Research</span><p class="text-[13px] text-zinc-600 leading-snug">5 candidates surfaced for Brightline pricing team backfill — see Maya's inbox</p><span class="text-[11px] text-zinc-400 mt-1">18m ago</span></div><i class="ph-fill ph-check-circle text-[18px] text-emerald-600 shrink-0 mt-0.5"></i></div>
+                        <div class="bg-surface border border-subtle rounded-lg p-4 flex items-start gap-3"><div class="flex-1 flex flex-col gap-1"><span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Drafting</span><p class="text-[13px] text-zinc-600 leading-snug">Q3 board update draft completed — saved to Cardinal entity</p><span class="text-[11px] text-zinc-400 mt-1">1h ago</span></div><i class="ph-fill ph-check-circle text-[18px] text-emerald-600 shrink-0 mt-0.5"></i></div>
+                        <div class="bg-surface border border-subtle rounded-lg p-4 flex items-start gap-3"><div class="flex-1 flex flex-col gap-1"><span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Data-pull</span><p class="text-[13px] text-zinc-600 leading-snug">NPS lift report for Magnolia pulled into entity</p><span class="text-[11px] text-zinc-400 mt-1">3h ago</span></div><i class="ph-fill ph-check-circle text-[18px] text-emerald-600 shrink-0 mt-0.5"></i></div>
+                        <div class="bg-surface border border-subtle rounded-lg p-4 flex items-start gap-3"><div class="flex-1 flex flex-col gap-1"><span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Follow-up</span><p class="text-[13px] text-zinc-600 leading-snug">Reminder sent to Devon re: integration plan</p><span class="text-[11px] text-zinc-400 mt-1">5h ago</span></div><i class="ph-fill ph-check-circle text-[18px] text-emerald-600 shrink-0 mt-0.5"></i></div>
+                    </div>
+                </div>
+            </aside>
+        </main>
+    </div>
+</body>
+</html>

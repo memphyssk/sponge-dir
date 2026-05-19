@@ -1,0 +1,14 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "c0000000-0000-0000-0000-000000000001",
+    "entityId": "a0000000-0000-0000-0000-000000000001",
+    "title": "Template Risk — replace with real risk title",
+    "description": "Describe the risk signal surfaced from entity exhaust or state. Replace with real customer-specific risk data.",
+    "severity": "high",
+    "status": "open",
+    "detectedAt": "2026-01-02T00:00:00.000Z",
+    "sourceExhaustIds": ["e0000000-0000-0000-0000-000000000001"],
+    "mitigationNotes": "Describe the mitigation approach here."
+  }
+]

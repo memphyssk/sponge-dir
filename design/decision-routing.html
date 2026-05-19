@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sponge Demo | Decisions</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { fontFamily: { satoshi: ['Satoshi', 'sans-serif'] }, colors: { background: '#F9F9F8', surface: '#FFFFFF', borderline: '#E8E8E6', offblack: '#121212' } } } }
+    </script>
+    <style>
+        :root { --ui-border: #E8E8E6; }
+        body { background-color: #F9F9F8; color: #18181A; }
+        .click-press { transition: transform 0.1s cubic-bezier(0.4, 0, 0.2, 1); }
+        .click-press:active { transform: scale(0.98); }
+        .segment-active { background-color: #FFFFFF; color: #18181A; box-shadow: 0 0 0 1px var(--ui-border); }
+        .segment-inactive { color: #71717A; background-color: transparent; }
+        .segment-inactive:hover { color: #27272A; background-color: rgba(24, 24, 26, 0.03); }
+        .b2b-card { background-color: #FFFFFF; border: 1px solid var(--ui-border); border-radius: 0.5rem; }
+    </style>
+</head>
+<body class="font-satoshi min-h-[100dvh] flex flex-col text-[14px]">
+    <div class="max-w-[1280px] w-full mx-auto px-4 md:px-6 lg:px-10 py-6 md:py-8 flex-1 flex flex-col">
+        <header class="flex shrink-0 items-center justify-between pb-4 border-b border-borderline">
+            <div>
+                <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-offblack">Decisions</h1>
+                <p class="text-[13px] text-zinc-500 font-medium mt-1">7 open <span class="mx-1.5 opacity-50">·</span> 3 awaiting your input <span class="mx-1.5 opacity-50">·</span> last weigh-in 12m ago</p>
+            </div>
+            <button class="h-9 w-9 rounded-full bg-surface border border-borderline flex items-center justify-center text-xs font-semibold text-zinc-700 hover:bg-zinc-50 click-press">MC</button>
+        </header>
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between py-4 shrink-0 gap-4">
+            <div class="flex items-center gap-3">
+                <div class="inline-flex items-center p-0.5 bg-zinc-100/80 rounded-[0.45rem] font-medium text-[13px]">
+                    <button class="segment-inactive px-3 py-1.5 rounded-[0.35rem]">All</button>
+                    <button class="segment-active px-3 py-1.5 rounded-[0.35rem]">Awaiting you</button>
+                    <button class="segment-inactive px-3 py-1.5 rounded-[0.35rem]">Urgent</button>
+                    <button class="segment-inactive px-3 py-1.5 rounded-[0.35rem]">Resolved</button>
+                </div>
+                <div class="h-4 w-[1px] bg-borderline mx-1 hidden sm:block"></div>
+                <button class="inline-flex items-center gap-1.5 text-[13px] font-medium text-zinc-600 hover:text-zinc-900 px-2 py-1 rounded hover:bg-zinc-100/50">Entity <i class="ph ph-caret-down text-[10px]"></i></button>
+                <button class="inline-flex items-center gap-1.5 text-[13px] font-medium text-zinc-600 hover:text-zinc-900 px-2 py-1 rounded hover:bg-zinc-100/50">Recency <i class="ph ph-caret-down text-[10px]"></i></button>
+            </div>
+            <button class="p-2 rounded hover:bg-zinc-100/80 text-zinc-400 hover:text-zinc-700 hidden sm:block"><i class="ph ph-magnifying-glass text-lg"></i></button>
+        </div>
+        <main class="flex flex-col lg:flex-row flex-1 gap-6 lg:gap-8 pt-2 pb-8">
+            <section class="w-full lg:w-[40%] flex flex-col shrink-0">
+                <div class="flex flex-col gap-2.5 pb-10">
+                    <div class="bg-zinc-50 border-[1.5px] border-zinc-900 rounded-lg p-4 flex flex-col gap-2.5 relative">
+                        <div class="flex items-start justify-between gap-4"><div class="flex items-center gap-1.5"><div class="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0"></div><span class="text-[13px] font-semibold text-zinc-900 truncate tracking-tight">Cardinal Air Systems</span></div><span class="bg-amber-50 text-amber-700 border border-amber-200/50 text-[10px] font-bold uppercase tracking-[0.08em] px-1.5 py-0.5 rounded-sm shrink-0">Due Fri</span></div>
+                        <h3 class="text-[14px] text-zinc-900 leading-snug line-clamp-2">Approve revised Q3 EBITDA recovery plan</h3>
+                        <p class="text-[11px] text-zinc-500 font-medium tracking-wide">Awaiting Maya Chen, Marcus Holloway</p>
+                    </div>
+                    <div class="b2b-card p-4 flex flex-col gap-2.5 cursor-pointer hover:bg-zinc-50/50 hover:border-zinc-300 group"><div class="flex items-start justify-between gap-4"><div class="flex items-center gap-1.5"><div class="w-1.5 h-1.5 rounded-full bg-zinc-300 shrink-0"></div><span class="text-[13px] font-semibold text-zinc-700 group-hover:text-zinc-900 truncate tracking-tight">Brightline Industrial</span></div><span class="bg-amber-50 text-amber-700 border border-amber-200/50 text-[10px] font-bold uppercase tracking-[0.08em] px-1.5 py-0.5 rounded-sm shrink-0">Due Mon</span></div><h3 class="text-[14px] text-zinc-700 group-hover:text-zinc-900 leading-snug line-clamp-2">Approve Monday pricing rollout strategy</h3><p class="text-[11px] text-zinc-400 font-medium tracking-wide">Awaiting Sarah Kim</p></div>
+                    <div class="b2b-card p-4 flex flex-col gap-2.5 cursor-pointer hover:bg-zinc-50/50 hover:border-zinc-300 group"><div class="flex items-start justify-between gap-4"><div class="flex items-center gap-1.5"><div class="w-1.5 h-1.5 rounded-full bg-zinc-300 shrink-0"></div><span class="text-[13px] font-semibold text-zinc-700 group-hover:text-zinc-900 truncate tracking-tight">Crescent Plumbing Group</span></div><span class="bg-red-50 text-red-700 border border-red-200/50 text-[10px] font-bold uppercase tracking-[0.08em] px-1.5 py-0.5 rounded-sm shrink-0">Overdue</span></div><h3 class="text-[14px] text-zinc-700 group-hover:text-zinc-900 leading-snug line-clamp-2">Replace regional manager — internal vs external candidate?</h3><p class="text-[11px] text-zinc-400 font-medium tracking-wide">Awaiting Maya Chen</p></div>
+                    <div class="b2b-card p-4 flex flex-col gap-2.5 cursor-pointer hover:bg-zinc-50/50 hover:border-zinc-300 group"><div class="flex items-start justify-between gap-4"><div class="flex items-center gap-1.5"><div class="w-1.5 h-1.5 rounded-full bg-zinc-300 shrink-0"></div><span class="text-[13px] font-semibold text-zinc-700 group-hover:text-zinc-900 truncate tracking-tight">Magnolia Service Co.</span></div><span class="bg-zinc-100 text-zinc-500 border border-zinc-200/60 text-[10px] font-bold uppercase tracking-[0.08em] px-1.5 py-0.5 rounded-sm shrink-0">Open</span></div><h3 class="text-[14px] text-zinc-700 group-hover:text-zinc-900 leading-snug line-clamp-2">Reinvest Q3 NPS gains into commercial expansion?</h3><p class="text-[11px] text-zinc-400 font-medium tracking-wide">Weighed in 2 of 4</p></div>
+                    <div class="b2b-card p-4 flex flex-col gap-2.5 cursor-pointer hover:bg-zinc-50/50 hover:border-zinc-300 group"><div class="flex items-start justify-between gap-4"><div class="flex items-center gap-1.5"><div class="w-1.5 h-1.5 rounded-full bg-zinc-300 shrink-0"></div><span class="text-[13px] font-semibold text-zinc-700 group-hover:text-zinc-900 truncate tracking-tight">Pacific Coast Controls</span></div><span class="bg-zinc-100 text-zinc-500 border border-zinc-200/60 text-[10px] font-bold uppercase tracking-[0.08em] px-1.5 py-0.5 rounded-sm shrink-0">Open</span></div><h3 class="text-[14px] text-zinc-700 group-hover:text-zinc-900 leading-snug line-clamp-2">Q4 capital allocation — defer or accelerate?</h3><p class="text-[11px] text-zinc-400 font-medium tracking-wide">Awaiting board</p></div>
+                    <div class="b2b-card p-4 flex flex-col gap-2.5 cursor-pointer hover:bg-zinc-50/50 hover:border-zinc-300 group"><div class="flex items-start justify-between gap-4"><div class="flex items-center gap-1.5"><div class="w-1.5 h-1.5 rounded-full bg-zinc-300 shrink-0"></div><span class="text-[13px] font-semibold text-zinc-700 group-hover:text-zinc-900 truncate tracking-tight">Riverbend Mechanical</span></div><span class="bg-zinc-100 text-zinc-500 border border-zinc-200/60 text-[10px] font-bold uppercase tracking-[0.08em] px-1.5 py-0.5 rounded-sm shrink-0">Open</span></div><h3 class="text-[14px] text-zinc-700 group-hover:text-zinc-900 leading-snug line-clamp-2">Hire 2 more for commercial-accounts team?</h3><p class="text-[11px] text-zinc-400 font-medium tracking-wide">Weighed in 3 of 5</p></div>
+                </div>
+            </section>
+            <section class="w-full lg:w-[60%] flex flex-col mt-8 lg:mt-0 pb-20 lg:pl-4">
+                <div class="flex flex-col border-b border-borderline pb-6">
+                    <a href="#" class="inline-flex items-center gap-1.5 text-[12px] font-medium text-zinc-500 hover:text-zinc-800 w-fit"><i class="ph ph-arrow-left"></i> Cardinal Air Systems</a>
+                    <h2 class="text-[20px] md:text-[24px] font-bold tracking-tight text-offblack mt-3 leading-snug">Approve revised Q3 EBITDA recovery plan</h2>
+                    <div class="flex items-center gap-2 mt-3 flex-wrap"><span class="bg-amber-50 text-amber-700 border border-amber-200/50 text-[11px] font-bold uppercase tracking-[0.08em] px-2 py-0.5 rounded-sm inline-flex items-center gap-1"><i class="ph ph-clock text-[12px]"></i> Due Fri Oct 24</span><span class="text-zinc-400 text-[13px]">·</span><span class="text-[13px] text-zinc-500 font-medium">Created by <span class="text-zinc-800">Maya Chen</span> 2d ago</span></div>
+                </div>
+                <div class="flex flex-col mt-6 gap-10">
+                    <div>
+                        <h4 class="text-[11px] font-bold uppercase tracking-widest text-zinc-400 mb-3">Context preamble</h4>
+                        <div class="b2b-card p-5"><p class="italic text-zinc-600 text-[14px] leading-relaxed">"Phase-2 integration synergies haven't landed; we need to decide whether to push the timeline or rework the EBITDA target before the board update."</p></div>
+                    </div>
+                    <div>
+                        <h4 class="text-[11px] font-bold uppercase tracking-widest text-zinc-400 mb-3">Related prior decisions</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <a href="#" class="inline-flex items-center gap-2 bg-zinc-100 hover:bg-zinc-200/60 border border-borderline rounded-md px-3 py-2 text-[12px] text-zinc-700 font-medium"><i class="ph ph-link-simple text-zinc-400"></i> Apr 2024: Acquired Cardinal Air at 5.2x EBITDA</a>
+                            <a href="#" class="inline-flex items-center gap-2 bg-zinc-100 hover:bg-zinc-200/60 border border-borderline rounded-md px-3 py-2 text-[12px] text-zinc-700 font-medium"><i class="ph ph-link-simple text-zinc-400"></i> Jul 2024: Phase-2 plan approved with $2.3M synergy target</a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-[11px] font-bold uppercase tracking-widest text-zinc-400 mb-3">Options on the table</h4>
+                        <div class="flex flex-col gap-3">
+                            <div class="b2b-card p-4 flex flex-col sm:flex-row sm:items-end justify-between gap-4"><div class="flex flex-col gap-2"><div class="flex items-center gap-2"><span class="bg-zinc-900 text-white text-[10px] font-bold uppercase px-1.5 py-0.5 rounded-sm">Opt A</span><span class="text-[14px] font-semibold text-zinc-900">Push timeline 60d, hold EBITDA target</span></div><p class="text-[12px] text-zinc-500 font-medium ml-1">Maya recommends <span class="mx-1 opacity-50">·</span> Marcus undecided</p></div><div class="flex items-center gap-3"><div class="flex bg-zinc-50 border border-borderline rounded text-[12px] font-medium text-zinc-600 overflow-hidden"><button class="px-2 py-1 hover:bg-zinc-100 border-r border-borderline flex items-center gap-1"><i class="ph ph-thumbs-up"></i> 1</button><button class="px-2 py-1 hover:bg-zinc-100"><i class="ph ph-thumbs-down"></i></button></div><button class="text-[12px] font-medium text-zinc-500 hover:text-zinc-900 underline decoration-borderline underline-offset-4">Add reasoning</button></div></div>
+                            <div class="b2b-card p-4 flex flex-col sm:flex-row sm:items-end justify-between gap-4"><div class="flex flex-col gap-2"><div class="flex items-center gap-2"><span class="bg-zinc-100 text-zinc-600 text-[10px] font-bold uppercase px-1.5 py-0.5 rounded-sm border border-borderline">Opt B</span><span class="text-[14px] font-semibold text-zinc-900">Hold timeline, revise target down to $1.8M</span></div><p class="text-[12px] text-zinc-500 font-medium ml-1">Marcus recommends <span class="mx-1 opacity-50">·</span> Maya skeptical</p></div><div class="flex items-center gap-3"><div class="flex bg-zinc-50 border border-borderline rounded text-[12px] font-medium text-zinc-600 overflow-hidden"><button class="px-2 py-1 hover:bg-zinc-100 border-r border-borderline flex items-center gap-1"><i class="ph ph-thumbs-up"></i> 1</button><button class="px-2 py-1 hover:bg-zinc-100"><i class="ph ph-thumbs-down"></i></button></div><button class="text-[12px] font-medium text-zinc-500 hover:text-zinc-900 underline decoration-borderline underline-offset-4">Add reasoning</button></div></div>
+                            <div class="b2b-card p-4 flex flex-col sm:flex-row sm:items-end justify-between gap-4"><div class="flex flex-col gap-2"><div class="flex items-center gap-2"><span class="bg-zinc-100 text-zinc-600 text-[10px] font-bold uppercase px-1.5 py-0.5 rounded-sm border border-borderline">Opt C</span><span class="text-[14px] font-semibold text-zinc-900">Re-segment customers, hit target via mix shift</span></div><p class="text-[12px] text-zinc-500 font-medium ml-1">Devon raised this idea <span class="mx-1 opacity-50">·</span> no formal recommendation yet</p></div><div class="flex items-center gap-3"><div class="flex bg-zinc-50 border border-borderline rounded text-[12px] font-medium text-zinc-600 overflow-hidden"><button class="px-2 py-1 hover:bg-zinc-100 border-r border-borderline"><i class="ph ph-thumbs-up"></i></button><button class="px-2 py-1 hover:bg-zinc-100"><i class="ph ph-thumbs-down"></i></button></div><button class="text-[12px] font-medium text-zinc-500 hover:text-zinc-900 underline decoration-borderline underline-offset-4">Add reasoning</button></div></div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-[11px] font-bold uppercase tracking-widest text-zinc-400 mb-4">Weigh-ins so far</h4>
+                        <div class="flex flex-col gap-6">
+                            <div class="flex gap-4"><div class="shrink-0 w-7 h-7 rounded-full bg-zinc-200 flex items-center justify-center text-[10px] font-bold text-zinc-600">M</div><div class="flex-1"><div class="flex items-baseline justify-between gap-4"><p class="text-[13px] text-zinc-900 font-medium">Maya Chen <span class="text-zinc-500 font-normal">weighed in:</span> <span class="bg-zinc-100 border border-borderline px-1.5 py-0.5 rounded text-[11px] font-bold ml-1">Option A</span></p><span class="text-[11px] text-zinc-400 shrink-0 font-medium">1d ago</span></div><div class="mt-2 b2b-card p-3.5 text-[13px] text-zinc-700 leading-relaxed"><span class="font-semibold text-zinc-900 text-[12px] uppercase tracking-wide block mb-1">Reasoning</span>The synergies WILL land if we get the systems integration into October. Pushing 60d preserves the strategic logic.</div></div></div>
+                            <div class="flex gap-4"><div class="shrink-0 w-7 h-7 rounded-full bg-zinc-200 flex items-center justify-center text-[10px] font-bold text-zinc-600">MH</div><div class="flex-1"><div class="flex items-baseline justify-between gap-4"><p class="text-[13px] text-zinc-900 font-medium">Marcus Holloway <span class="text-zinc-500 font-normal">weighed in:</span> <span class="bg-zinc-100 border border-borderline px-1.5 py-0.5 rounded text-[11px] font-bold ml-1">Option B</span></p><span class="text-[11px] text-zinc-400 shrink-0 font-medium">5h ago</span></div><div class="mt-2 b2b-card p-3.5 text-[13px] text-zinc-700 leading-relaxed"><span class="font-semibold text-zinc-900 text-[12px] uppercase tracking-wide block mb-1">Reasoning</span>The board has lower tolerance for slipped timelines than for revised targets. We've already shifted Phase-2 once.</div></div></div>
+                        </div>
+                    </div>
+                    <div class="bg-zinc-50/80 border border-borderline rounded-xl p-5 flex flex-col md:flex-row justify-between items-start md:items-center gap-5">
+                        <div class="flex flex-col gap-2.5"><span class="text-[13px] font-medium text-zinc-700">Route framework to:</span><div class="flex flex-wrap gap-2"><div class="inline-flex items-center b2b-card h-9 px-2.5 gap-2 pr-3"><div class="w-5 h-5 rounded-full bg-zinc-200 flex items-center justify-center text-[9px] font-bold">MC</div><span class="text-[12px] font-semibold text-zinc-900">Maya Chen</span></div><div class="inline-flex items-center b2b-card h-9 px-2.5 gap-2 pr-3"><div class="w-5 h-5 rounded-full bg-zinc-200 flex items-center justify-center text-[9px] font-bold">MH</div><span class="text-[12px] font-semibold text-zinc-900">Marcus Holloway</span></div><div class="inline-flex items-center b2b-card h-9 px-2.5 gap-2 pr-3"><div class="w-5 h-5 rounded-full bg-zinc-200 flex items-center justify-center text-[9px] font-bold">DP</div><span class="text-[12px] font-semibold text-zinc-900">Devon Patel</span></div></div></div>
+                        <button class="bg-offblack text-white hover:bg-zinc-800 rounded-md px-5 py-2.5 text-[13px] font-medium click-press whitespace-nowrap flex items-center gap-2 shadow-[0_1px_2px_rgba(0,0,0,0.05)]">Send routing <i class="ph ph-paper-plane-right opacity-80"></i></button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

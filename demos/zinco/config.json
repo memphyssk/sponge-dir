@@ -1,0 +1,24 @@
+{
+  "__configVersion": 1,
+  "customerName": "Zinco",
+  "framingLine": "Here's what Sponge looks like for Zinco",
+  "icpShape": "C-multi-client-agency",
+  "scenes": [
+    {
+      "blurb": "Dispatching work across Zinco's client projects with the underlying exhaust attached — not a Slack one-liner.",
+      "id": "tasks",
+      "title": "Task dispatch across Zinco's entities"
+    },
+    {
+      "blurb": "Dispatch specialised agents across Zinco's client projects to detect stalls, summarize momentum, and route tasks automatically.",
+      "id": "agents",
+      "title": "Agents working across Zinco's entities"
+    },
+    {
+      "blurb": "A structured process spanning Zinco's client projects, tracked end-to-end with a full audit trail.",
+      "id": "processes",
+      "title": "Cross-client processes tracked end-to-end at Zinco"
+    }
+  ],
+  "slug": "zinco"
+}

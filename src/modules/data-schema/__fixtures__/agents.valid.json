@@ -1,0 +1,15 @@
+{
+  "__schemaVersion": 2,
+  "id": "b8c9d0e1-f2a3-4567-1234-678901234567",
+  "name": "Deal Stall Detector",
+  "description": "Monitors deal entities for communication gaps and velocity drops. Surfaces risks when champions go dark or key milestones slip. Auto-creates tasks for AEs on detection.",
+  "role": "risk-detector",
+  "status": "active",
+  "watchedEntityIds": ["a1b2c3d4-e5f6-7890-abcd-ef1234567890"],
+  "lastRunAt": "2026-05-10T06:00:00.000Z",
+  "config": {
+    "silenceThresholdDays": 7,
+    "velocityDropPercent": 50
+  },
+  "createdAt": "2026-02-01T09:00:00.000Z"
+}

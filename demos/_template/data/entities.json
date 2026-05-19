@@ -1,0 +1,30 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "a0000000-0000-0000-0000-000000000001",
+    "name": "Template Entity Alpha",
+    "type": "deal",
+    "status": "active",
+    "trajectory": "accelerating",
+    "riskState": "on-track",
+    "ownerId": "b0000000-0000-0000-0000-000000000001",
+    "tags": ["template", "example"],
+    "metadata": { "note": "Replace with real customer entity data" },
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "a0000000-0000-0000-0000-000000000002",
+    "name": "Template Entity Beta",
+    "type": "account",
+    "status": "active",
+    "trajectory": "stable",
+    "riskState": "at-risk",
+    "ownerId": "b0000000-0000-0000-0000-000000000002",
+    "tags": ["template", "example"],
+    "metadata": { "note": "Replace with real customer entity data" },
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  }
+]

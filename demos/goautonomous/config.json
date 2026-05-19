@@ -1,0 +1,24 @@
+{
+  "__configVersion": 1,
+  "customerName": "Go Autonomous",
+  "framingLine": "Here's what Sponge looks like for Go Autonomous",
+  "icpShape": "B-complex-enterprise",
+  "scenes": [
+    {
+      "blurb": "A live cross-entity picture of every accounts and deals Go Autonomous is operating, surfaced from existing exhaust — no manual entry.",
+      "id": "portfolio",
+      "title": "Go Autonomous's portfolio at a glance"
+    },
+    {
+      "blurb": "Risks forming on Go Autonomous's accounts and deals that haven't hit the forecast yet — surfaced from chats, emails, and signals.",
+      "id": "risks",
+      "title": "Risks before they reach Go Autonomous's forecast"
+    },
+    {
+      "blurb": "A structured process spanning Go Autonomous's accounts and deals, tracked end-to-end with a full audit trail.",
+      "id": "processes",
+      "title": "Cross-team processes tracked end-to-end at Go Autonomous"
+    }
+  ],
+  "slug": "goautonomous"
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "55555555-0000-0000-0000-000000000001",
+    "name": "Deal Stall Detector",
+    "description": "Monitors deal entities for communication gaps and champion-silence patterns. Surfaces risks when follow-ups go unanswered beyond configured thresholds.",
+    "role": "risk-detector",
+    "status": "active",
+    "watchedEntityIds": [
+      "11111111-0000-0000-0000-000000000001",
+      "11111111-0000-0000-0000-000000000002"
+    ],
+    "lastRunAt": "2026-05-14T06:00:00.000Z",
+    "config": { "silenceThresholdDays": 7, "velocityDropPercent": 50 },
+    "createdAt": "2026-02-01T09:00:00.000Z"
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "55555555-0000-0000-0000-000000000002",
+    "name": "Portfolio Momentum Summarizer",
+    "description": "Generates weekly cross-entity momentum summaries: trajectory shifts, exhaust signal density, and at-risk entity count deltas.",
+    "role": "summarizer",
+    "status": "active",
+    "watchedEntityIds": [
+      "11111111-0000-0000-0000-000000000001",
+      "11111111-0000-0000-0000-000000000002",
+      "11111111-0000-0000-0000-000000000003",
+      "11111111-0000-0000-0000-000000000004",
+      "11111111-0000-0000-0000-000000000005",
+      "11111111-0000-0000-0000-000000000006"
+    ],
+    "lastRunAt": "2026-05-13T07:00:00.000Z",
+    "config": { "cadenceDays": 7, "includeTrends": true },
+    "createdAt": "2026-01-15T09:00:00.000Z"
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "55555555-0000-0000-0000-000000000003",
+    "name": "Task Router",
+    "description": "Auto-creates and routes tasks when a risk is surfaced or a decision is approved. Assigns based on entity owner and role-based rules.",
+    "role": "task-router",
+    "status": "active",
+    "watchedEntityIds": [
+      "11111111-0000-0000-0000-000000000001",
+      "11111111-0000-0000-0000-000000000002",
+      "11111111-0000-0000-0000-000000000003",
+      "11111111-0000-0000-0000-000000000006"
+    ],
+    "lastRunAt": "2026-05-14T08:30:00.000Z",
+    "config": { "maxTasksPerRun": 5 },
+    "createdAt": "2026-03-01T09:00:00.000Z"
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "55555555-0000-0000-0000-000000000004",
+    "name": "Onboarding Process Runner",
+    "description": "Drives multi-entity onboarding playbook execution: tracks phase completion, surfaces blockers, and pings owners on overdue steps.",
+    "role": "process-runner",
+    "status": "active",
+    "watchedEntityIds": [
+      "11111111-0000-0000-0000-000000000004",
+      "11111111-0000-0000-0000-000000000005"
+    ],
+    "lastRunAt": "2026-05-14T09:00:00.000Z",
+    "config": { "playbookId": "77777777-0000-0000-0000-000000000002" },
+    "createdAt": "2026-04-01T09:00:00.000Z"
+  }
+]

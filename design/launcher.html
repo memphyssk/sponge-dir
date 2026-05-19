@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>goautonomous - Sponge Demo Launcher</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { satoshi: ['Satoshi', 'sans-serif'] },
+                    colors: { offwhite: '#F9F9F8', borderlight: '#E8E8E6' }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #F9F9F8; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        @keyframes calmFadeIn { 0% { opacity: 0; transform: translateY(8px); } 100% { opacity: 1; transform: translateY(0); } }
+        .animate-calm-fade { animation: calmFadeIn 0.6s cubic-bezier(0.2, 0, 0, 1) forwards; opacity: 0; }
+        button:focus-visible { outline: 1px solid #71717a; outline-offset: -1px; }
+    </style>
+</head>
+<body class="text-zinc-900 font-satoshi min-h-[100dvh] flex flex-col selection:bg-zinc-200 selection:text-zinc-900">
+    <main class="w-full max-w-[1536px] mx-auto px-6 md:px-10 py-16 lg:py-24 flex-1 flex flex-col justify-center animate-calm-fade">
+        <header class="w-full mb-8">
+            <h1 class="text-[22px] font-semibold tracking-tight text-zinc-900 leading-none">goautonomous</h1>
+            <p class="text-[13px] text-zinc-500 mt-[12px] font-medium tracking-tight">A Sponge demo prepared for your team &middot; 3 scenes &middot; synced from your team's exhaust</p>
+        </header>
+        <div class="max-w-[800px] mb-12">
+            <p class="text-[13px] text-zinc-600 leading-[1.6]">Here's what Sponge looks like for goautonomous &mdash; a one-glance picture of every entity your team is operating in parallel, with the kind of cross-entity moves Sponge enables. Pick a scene to start; the presenter will narrate.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full">
+            <button type="button" class="group text-left bg-white border border-borderlight rounded-lg p-[28px] h-[240px] flex flex-col hover:border-zinc-300 transition-colors duration-150 active:scale-[0.99] shadow-none cursor-pointer">
+                <span class="block text-xs uppercase tracking-wider text-zinc-400 font-semibold mb-6">Read-Side</span>
+                <h2 class="text-[20px] font-semibold tracking-tight text-zinc-900 mb-3 leading-tight">Portfolio overview</h2>
+                <p class="text-[13px] text-zinc-600 leading-[1.5] line-clamp-3">A live cross-entity picture of every account your team is integrating, surfaced from existing exhaust &mdash; no manual entry.</p>
+                <div class="mt-auto flex items-center justify-between w-full pt-4">
+                    <span class="text-[11px] text-zinc-500 font-medium tracking-tight">12 entities visible</span>
+                    <i class="ph ph-arrow-right text-[14px] text-zinc-300 group-hover:text-zinc-600 group-hover:translate-x-[2px] transition-all duration-200"></i>
+                </div>
+            </button>
+            <button type="button" class="group text-left bg-white border border-borderlight rounded-lg p-[28px] h-[240px] flex flex-col hover:border-zinc-300 transition-colors duration-150 active:scale-[0.99] shadow-none cursor-pointer">
+                <span class="block text-xs uppercase tracking-wider text-zinc-400 font-semibold mb-6">Read-Side</span>
+                <h2 class="text-[20px] font-semibold tracking-tight text-zinc-900 mb-3 leading-tight">Risk feed</h2>
+                <p class="text-[13px] text-zinc-600 leading-[1.5] line-clamp-3">Risks forming on accounts that haven't hit the forecast yet &mdash; surfaced from chats, emails, and CRM signals.</p>
+                <div class="mt-auto flex items-center justify-between w-full pt-4">
+                    <span class="text-[11px] text-zinc-500 font-medium tracking-tight">4 open risks</span>
+                    <i class="ph ph-arrow-right text-[14px] text-zinc-300 group-hover:text-zinc-600 group-hover:translate-x-[2px] transition-all duration-200"></i>
+                </div>
+            </button>
+            <button type="button" class="group text-left bg-white border border-borderlight rounded-lg p-[28px] h-[240px] flex flex-col hover:border-zinc-300 transition-colors duration-150 active:scale-[0.99] shadow-none cursor-pointer text-balance">
+                <span class="block text-xs uppercase tracking-wider text-zinc-400 font-semibold mb-6">Write-Side</span>
+                <h2 class="text-[20px] font-semibold tracking-tight text-zinc-900 mb-3 leading-tight">Task assignment with context</h2>
+                <p class="text-[13px] text-zinc-600 leading-[1.5] line-clamp-3">Dispatching work to the right account owner with the underlying exhaust attached &mdash; not a Slack one-liner.</p>
+                <div class="mt-auto flex items-center justify-between w-full pt-4">
+                    <span class="text-[11px] text-zinc-500 font-medium tracking-tight">23 in-flight tasks</span>
+                    <i class="ph ph-arrow-right text-[14px] text-zinc-300 group-hover:text-zinc-600 group-hover:translate-x-[2px] transition-all duration-200"></i>
+                </div>
+            </button>
+        </div>
+        <footer class="mt-24 border-t border-borderlight flex items-center h-12">
+            <p class="text-[11px] text-zinc-400 tracking-tight">Sponge Demo &middot; build a1b2c3 &middot; presenter: Maya Chen</p>
+        </footer>
+    </main>
+</body>
+</html>

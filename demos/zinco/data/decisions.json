@@ -1,0 +1,26 @@
+[
+  {
+    "__schemaVersion": 2,
+    "entityId": "bb001111-1111-1111-1111-111111111111",
+    "id": "bb006666-6666-6666-6666-666666666666",
+    "madeAt": "2026-01-12T00:00:00.000Z",
+    "madeBy": "bb000003-0003-0003-0003-000000000003",
+    "outcome": "approved",
+    "rationale": "This decision was made based on operational requirements.",
+    "relatedRiskIds": [
+      "bb005555-5555-5555-5555-555555555555"
+    ],
+    "relatedTaskIds": [
+      "bb004444-4444-4444-4444-444444444444"
+    ],
+    "threadEntries": [
+      {
+        "authorId": "bb000003-0003-0003-0003-000000000003",
+        "body": "Reviewed the updated approach and the direction looks sound.",
+        "id": "bb007777-7777-7777-7777-777777777777",
+        "postedAt": "2026-01-12T09:00:00.000Z"
+      }
+    ],
+    "title": "Decision 1"
+  }
+]

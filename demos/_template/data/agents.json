@@ -1,0 +1,17 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "a5000000-0000-0000-0000-000000000001",
+    "name": "Template Agent — replace with real agent name",
+    "description": "Describe what this agent monitors or executes across the entity portfolio. Replace with customer-specific agent configuration.",
+    "role": "monitor",
+    "status": "active",
+    "watchedEntityIds": [
+      "a0000000-0000-0000-0000-000000000001",
+      "a0000000-0000-0000-0000-000000000002"
+    ],
+    "lastRunAt": "2026-01-04T06:00:00.000Z",
+    "config": { "note": "Replace with real agent configuration parameters" },
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  }
+]

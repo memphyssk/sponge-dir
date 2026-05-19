@@ -1,0 +1,22 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "d0000000-0000-0000-0000-000000000001",
+    "entityId": "a0000000-0000-0000-0000-000000000001",
+    "title": "Template Decision — replace with real decision title",
+    "rationale": "Describe why this decision was made, referencing the relevant risk or entity state.",
+    "outcome": "approved",
+    "madeBy": "b0000000-0000-0000-0000-000000000001",
+    "madeAt": "2026-01-03T00:00:00.000Z",
+    "relatedTaskIds": ["f0000000-0000-0000-0000-000000000001"],
+    "relatedRiskIds": ["c0000000-0000-0000-0000-000000000001"],
+    "threadEntries": [
+      {
+        "id": "d0000001-0000-0000-0000-000000000001",
+        "authorId": "b0000000-0000-0000-0000-000000000001",
+        "body": "Template thread entry — replace with real discussion content.",
+        "postedAt": "2026-01-03T00:00:00.000Z"
+      }
+    ]
+  }
+]

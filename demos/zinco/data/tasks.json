@@ -1,0 +1,14 @@
+[
+  {
+    "__schemaVersion": 2,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "description": "Complete the associated action.",
+    "entityId": "bb001111-1111-1111-1111-111111111111",
+    "id": "bb004444-4444-4444-4444-444444444444",
+    "priority": "high",
+    "status": "todo",
+    "tags": [],
+    "title": "Action item 1",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  }
+]

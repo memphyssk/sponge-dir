@@ -1,0 +1,13 @@
+{
+  "__schemaVersion": 2,
+  "id": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+  "entityId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "title": "Decision with invalid outcome",
+  "rationale": "Testing invalid outcome enum value.",
+  "outcome": "maybe",
+  "madeBy": "f0e1d2c3-b4a5-6789-0fed-cba987654321",
+  "madeAt": "2026-05-08T17:00:00.000Z",
+  "relatedTaskIds": [],
+  "relatedRiskIds": [],
+  "threadEntries": []
+}

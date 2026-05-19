@@ -1,0 +1,10 @@
+{
+  "__schemaVersion": 2,
+  "id": "d4e5f6a7-b8c9-0123-def0-234567890123",
+  "entityId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "title": "Risk missing severity field",
+  "description": "This fixture is missing the required severity field.",
+  "status": "open",
+  "detectedAt": "2026-05-09T08:00:00.000Z",
+  "sourceExhaustIds": []
+}

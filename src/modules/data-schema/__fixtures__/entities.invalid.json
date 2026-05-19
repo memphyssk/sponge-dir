@@ -1,0 +1,11 @@
+{
+  "__schemaVersion": 2,
+  "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "name": "Missing Status Entity",
+  "type": "deal",
+  "ownerId": "f0e1d2c3-b4a5-6789-0fed-cba987654321",
+  "tags": [],
+  "metadata": {},
+  "createdAt": "2026-01-15T09:00:00.000Z",
+  "updatedAt": "2026-05-10T14:30:00.000Z"
+}

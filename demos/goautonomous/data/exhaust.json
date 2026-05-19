@@ -1,0 +1,32 @@
+[
+  {
+    "__schemaVersion": 2,
+    "entityId": "aa000001-1111-4111-8111-111111111111",
+    "id": "aa00a001-0001-4001-8001-0000000000a1",
+    "participants": [
+      "Jordan Mercer",
+      "Alex Hartley"
+    ],
+    "source": "email",
+    "sourceApp": "gmail",
+    "summary": "Activity update logged for this entity.",
+    "tags": [],
+    "timestamp": "2026-02-03T09:30:00.000Z",
+    "title": "Activity log 1"
+  },
+  {
+    "__schemaVersion": 2,
+    "entityId": "aa000002-2222-4222-8222-222222222222",
+    "id": "aa00a002-0002-4002-8002-0000000000a2",
+    "participants": [
+      "Alex Hartley",
+      "Morgan Quinn"
+    ],
+    "source": "call",
+    "sourceApp": "zoom",
+    "summary": "Activity update logged for this entity.",
+    "tags": [],
+    "timestamp": "2026-02-09T14:00:00.000Z",
+    "title": "Activity log 2"
+  }
+]

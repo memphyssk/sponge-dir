@@ -1,0 +1,15 @@
+[
+  {
+    "__schemaVersion": 2,
+    "description": "A risk has been detected.",
+    "detectedAt": "2026-01-05T00:00:00.000Z",
+    "entityId": "cc001111-1111-1111-1111-111111111111",
+    "id": "cc005555-5555-5555-5555-555555555555",
+    "severity": "high",
+    "sourceExhaustIds": [
+      "cc003333-3333-3333-3333-333333333333"
+    ],
+    "status": "open",
+    "title": "Risk signal 1"
+  }
+]

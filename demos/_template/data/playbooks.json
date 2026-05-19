@@ -1,0 +1,28 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "ab000000-0000-0000-0000-000000000001",
+    "name": "Template Playbook — replace with real playbook name",
+    "description": "Describe the recurring process this playbook encodes. Replace with customer-specific playbook steps.",
+    "applicableEntityTypes": ["deal", "account"],
+    "steps": [
+      {
+        "order": 0,
+        "title": "Step 1 — replace with real step title",
+        "description": "Describe the first action in this playbook. Replace with customer-specific content.",
+        "ownerRole": "ae",
+        "estimatedDays": 1
+      },
+      {
+        "order": 1,
+        "title": "Step 2 — replace with real step title",
+        "description": "Describe the second action in this playbook. Replace with customer-specific content.",
+        "ownerRole": "cs-lead",
+        "estimatedDays": 2
+      }
+    ],
+    "tags": ["template", "example"],
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  }
+]

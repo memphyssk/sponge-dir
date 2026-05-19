@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased text-zinc-900 bg-white">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sponge Email Digest Mockup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = { theme: { extend: { fontFamily: { sans: ['Satoshi', 'sans-serif'] } } } }
+    </script>
+    <style>
+        .custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+        .custom-scroll::-webkit-scrollbar-track { background: transparent; }
+        .custom-scroll::-webkit-scrollbar-thumb { background: rgba(161, 161, 170, 0.3); border-radius: 10px; }
+        @keyframes fadeInUp { 0% { opacity: 0; transform: translateY(10px); } 100% { opacity: 1; transform: translateY(0); } }
+        .stagger-item { opacity: 0; animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards; animation-delay: calc(var(--delay) * 60ms); }
+    </style>
+</head>
+<body class="selection:bg-zinc-200 overflow-hidden flex flex-col h-[100dvh]">
+    <div class="flex flex-1 overflow-hidden w-full bg-white">
+        <aside class="hidden lg:flex w-[240px] flex-col border-r border-zinc-200 bg-zinc-50/50 pt-4">
+            <div class="px-5 pb-6 flex items-center gap-2"><i class="ph-fill ph-envelope-simple text-xl text-zinc-900"></i><span class="font-bold text-sm tracking-tight text-zinc-900">Mail App</span></div>
+            <div class="px-3 mb-6"><button class="flex items-center gap-2 bg-zinc-900 text-white font-medium text-[14px] px-5 py-2.5 rounded-lg shadow-md"><i class="ph ph-pencil-simple text-lg"></i>Compose</button></div>
+            <nav class="flex-1 px-3 space-y-0.5 custom-scroll overflow-y-auto">
+                <a href="#" class="flex items-center justify-between px-3 py-2 bg-zinc-200/60 rounded-md text-zinc-900 font-semibold"><div class="flex items-center gap-3"><i class="ph-fill ph-tray text-lg"></i><span class="text-[13.5px]">Inbox</span></div><span class="text-[11px] font-bold bg-zinc-900 text-white rounded px-1.5 py-0.5">12</span></a>
+                <a href="#" class="flex items-center px-3 py-2 rounded-md text-zinc-700 hover:bg-zinc-100"><i class="ph ph-star text-lg mr-3"></i><span class="text-[13.5px] font-medium">Starred</span></a>
+                <a href="#" class="flex items-center px-3 py-2 rounded-md text-zinc-700 hover:bg-zinc-100"><i class="ph ph-paper-plane-right text-lg mr-3"></i><span class="text-[13.5px] font-medium">Sent</span></a>
+                <a href="#" class="flex items-center px-3 py-2 rounded-md text-zinc-700 hover:bg-zinc-100"><i class="ph ph-file text-lg mr-3"></i><span class="text-[13.5px] font-medium">Drafts</span></a>
+                <a href="#" class="flex items-center px-3 py-2 rounded-md text-zinc-700 hover:bg-zinc-100"><i class="ph ph-envelope-open text-lg mr-3"></i><span class="text-[13.5px] font-medium">All Mail</span></a>
+                <div class="pt-8 pb-1 px-3 flex items-center justify-between"><h3 class="text-[11px] uppercase tracking-wider font-bold text-zinc-400">Labels</h3></div>
+                <a href="#" class="flex items-center px-3 py-1.5 rounded-md text-zinc-700"><span class="w-2.5 h-2.5 rounded-[2px] bg-sky-500 mr-3"></span><span class="text-[13px]">Portfolio</span></a>
+                <a href="#" class="flex items-center px-3 py-1.5 rounded-md text-zinc-900 font-semibold"><span class="w-2.5 h-2.5 rounded-[2px] bg-zinc-900 mr-3"></span><span class="text-[13px]">Sponge</span></a>
+                <a href="#" class="flex items-center px-3 py-1.5 rounded-md text-zinc-700"><span class="w-2.5 h-2.5 rounded-[2px] bg-rose-500 mr-3"></span><span class="text-[13px]">Cardinal</span></a>
+                <a href="#" class="flex items-center px-3 py-1.5 rounded-md text-zinc-700"><span class="w-2.5 h-2.5 rounded-[2px] bg-amber-500 mr-3"></span><span class="text-[13px]">Brightline</span></a>
+            </nav>
+        </aside>
+        <main class="flex-1 flex flex-col min-w-0 bg-white">
+            <header class="h-14 border-b border-zinc-200 bg-white flex items-center justify-between px-4 lg:px-6 sticky top-0 z-10">
+                <div class="flex items-center gap-4"><h1 class="text-[16px] font-semibold text-zinc-900 tracking-tight hidden sm:block">Inbox</h1></div>
+                <div class="flex items-center gap-4"><div class="relative hidden sm:block w-64"><i class="ph ph-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-zinc-400"></i><input type="text" placeholder="Search mail" class="w-full bg-zinc-100/80 border border-transparent rounded-full py-1.5 pl-9 pr-4 text-[13px] h-8"></div><div class="w-8 h-8 rounded-full bg-zinc-200 flex items-center justify-center text-[11px] font-bold text-zinc-700">MC</div></div>
+            </header>
+            <div class="flex-1 overflow-y-auto custom-scroll">
+                <article class="max-w-[720px] mx-auto px-4 sm:px-8 py-8 sm:py-12 bg-white pb-32">
+                    <div class="mb-10 stagger-item" style="--delay: 1">
+                        <h2 class="text-[22px] sm:text-[26px] font-semibold tracking-tight text-zinc-900 leading-tight mb-6">Your portfolio · Mon May 14</h2>
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div class="flex items-center gap-3"><div class="w-10 h-10 bg-zinc-900 rounded flex items-center justify-center shadow-sm"><span class="text-white font-bold text-lg">S</span></div><div><div class="flex items-center gap-1.5"><span class="font-bold text-[14px] text-zinc-900">Sponge</span><span class="text-[13px] text-zinc-500 font-medium">&lt;portfolio@sponge.app&gt;</span></div><div class="text-[11px] text-zinc-400 flex items-center gap-1 mt-0.5">to me <i class="ph-fill ph-caret-down text-[10px]"></i></div></div></div>
+                            <div class="text-[12px] text-zinc-400 font-medium">9:01 AM (3 hours ago)</div>
+                        </div>
+                    </div>
+                    <div class="text-zinc-800 leading-relaxed text-[14px]">
+                        <p class="text-[15px] font-medium text-zinc-700 mb-10 stagger-item" style="--delay: 2">Good morning, Maya — quick scan before your 10am with the Operating Committee:</p>
+                        <div class="mt-10 stagger-item" style="--delay: 3">
+                            <h3 class="text-[11.5px] uppercase tracking-[0.1em] font-bold text-zinc-400 mb-4 flex items-center gap-2"><i class="ph-fill ph-warning-circle text-rose-400 text-sm"></i>Top 3 risks this week</h3>
+                            <div class="space-y-2.5">
+                                <div class="bg-white border border-zinc-200 rounded-lg p-3.5 flex items-start gap-3.5"><div class="pt-1.5"><div class="w-1.5 h-1.5 rounded-full bg-rose-500"></div></div><div class="flex-1"><div class="flex items-baseline justify-between mb-0.5"><span class="font-bold text-[14px] text-zinc-900 tracking-tight">Cardinal Air Systems</span><i class="ph ph-arrow-up-right text-zinc-300 text-sm"></i></div><p class="text-[13px] text-zinc-600 font-medium mb-1.5">Q3 EBITDA target behind, integration synergies unrealized</p><div class="flex items-center gap-1.5 text-[11px] font-medium text-zinc-400"><i class="ph-fill ph-envelope-simple"></i> Gmail <span class="mx-0.5 opacity-50">&bull;</span> 2h ago</div></div></div>
+                                <div class="bg-white border border-zinc-200 rounded-lg p-3.5 flex items-start gap-3.5"><div class="pt-1.5"><div class="w-1.5 h-1.5 rounded-full bg-rose-500"></div></div><div class="flex-1"><div class="flex items-baseline justify-between mb-0.5"><span class="font-bold text-[14px] text-zinc-900 tracking-tight">Crescent Plumbing Group</span><i class="ph ph-arrow-up-right text-zinc-300 text-sm"></i></div><p class="text-[13px] text-zinc-600 font-medium mb-1.5">Regional manager loss, customer renewal risk rising</p><div class="flex items-center gap-1.5 text-[11px] font-medium text-zinc-400"><i class="ph-fill ph-slack-logo"></i> Slack <span class="mx-0.5 opacity-50">&bull;</span> 4h ago</div></div></div>
+                                <div class="bg-white border border-zinc-200 rounded-lg p-3.5 flex items-start gap-3.5"><div class="pt-1.5"><div class="w-1.5 h-1.5 rounded-full bg-rose-500"></div></div><div class="flex-1"><div class="flex items-baseline justify-between mb-0.5"><span class="font-bold text-[14px] text-zinc-900 tracking-tight">Pacific Coast Controls</span><i class="ph ph-arrow-up-right text-zinc-300 text-sm"></i></div><p class="text-[13px] text-zinc-600 font-medium mb-1.5">Q4 capital allocation decision past response window</p><div class="flex items-center gap-1.5 text-[11px] font-medium text-zinc-400"><i class="ph-fill ph-brain"></i> System inference <span class="mx-0.5 opacity-50">&bull;</span> 3d ago</div></div></div>
+                            </div>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-zinc-100 stagger-item" style="--delay: 4">
+                            <h3 class="text-[11.5px] uppercase tracking-[0.1em] font-bold text-zinc-400 mb-4 flex items-center gap-2"><i class="ph-fill ph-check-square-offset text-amber-500 text-sm"></i>Decisions awaiting your input</h3>
+                            <div class="space-y-2.5">
+                                <div class="bg-white border border-zinc-200 rounded-lg p-3.5"><div class="flex items-start justify-between gap-4"><div><div class="font-bold text-[14px] text-zinc-900 tracking-tight mb-0.5">Cardinal Air Systems</div><div class="text-[13px] text-zinc-600 font-medium">Approve revised Q3 EBITDA recovery plan</div></div><span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] uppercase tracking-wider font-bold bg-amber-100 text-amber-800 shrink-0">Due Fri</span></div></div>
+                                <div class="bg-white border border-zinc-200 rounded-lg p-3.5"><div class="flex items-start justify-between gap-4"><div><div class="font-bold text-[14px] text-zinc-900 tracking-tight mb-0.5">Brightline Industrial</div><div class="text-[13px] text-zinc-600 font-medium">Approve Monday pricing rollout strategy</div></div><span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] uppercase tracking-wider font-bold bg-amber-100 text-amber-800 shrink-0">Due Mon</span></div></div>
+                            </div>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-zinc-100 stagger-item" style="--delay: 5">
+                            <h3 class="text-[11.5px] uppercase tracking-[0.1em] font-bold text-zinc-400 mb-4 flex items-center gap-2"><i class="ph-fill ph-trend-up text-emerald-500 text-sm"></i>Recent wins</h3>
+                            <div class="space-y-3 pl-1">
+                                <div class="flex items-start gap-3"><div class="pt-1.5"><div class="w-1.5 h-1.5 rounded-full bg-emerald-500"></div></div><div><span class="font-bold text-zinc-900">Bayou Boiler Works</span><span class="mx-1 text-zinc-400">·</span><span class="text-zinc-600">Integration phase 2 milestone hit — payroll migrated</span></div></div>
+                                <div class="flex items-start gap-3"><div class="pt-1.5"><div class="w-1.5 h-1.5 rounded-full bg-emerald-500"></div></div><div><span class="font-bold text-zinc-900">Magnolia Service Co.</span><span class="mx-1 text-zinc-400">·</span><span class="text-zinc-600">NPS hit 67 (+11 pts), routed to portfolio committee</span></div></div>
+                            </div>
+                        </div>
+                        <div class="mt-12 mb-10 pt-8 border-t border-zinc-200/80 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 stagger-item" style="--delay: 6">
+                            <div class="flex items-center gap-1.5 text-[13px] text-zinc-700 font-medium bg-zinc-50 px-3 py-1.5 rounded border border-zinc-200/60"><span class="font-bold text-zinc-900">12</span> entities</div>
+                            <span class="text-zinc-300">·</span>
+                            <div class="flex items-center gap-1.5 text-[13px] text-zinc-700 font-medium bg-rose-50/50 px-3 py-1.5 rounded border border-rose-100"><span class="font-bold text-rose-600">4</span> open risks</div>
+                            <span class="text-zinc-300">·</span>
+                            <div class="flex items-center gap-1.5 text-[13px] text-zinc-700 font-medium bg-amber-50/50 px-3 py-1.5 rounded border border-amber-100"><span class="font-bold text-amber-600">7</span> pending decisions</div>
+                            <span class="text-zinc-300">·</span>
+                            <div class="flex items-center gap-1.5 text-[13px] text-zinc-700 font-medium bg-zinc-50 px-3 py-1.5 rounded border border-zinc-200/60"><span class="font-bold text-zinc-900">23</span> in-flight tasks</div>
+                        </div>
+                        <div class="mt-10 mb-16 text-center stagger-item" style="--delay: 7">
+                            <button class="inline-flex items-center justify-center bg-zinc-900 text-white rounded-lg px-8 py-3.5 font-medium text-[15px] tracking-wide shadow-lg">Open Sponge Dashboard<i class="ph-bold ph-arrow-right ml-2"></i></button>
+                        </div>
+                        <div class="text-center pt-8 border-t border-zinc-100 stagger-item" style="--delay: 8">
+                            <p class="text-[11px] text-zinc-400 font-medium inline-flex items-center gap-1"><span class="w-3 h-3 bg-zinc-900 rounded-[2px] flex items-center justify-center text-[8px] text-white font-bold">S</span>Sponge · sponge.app</p>
+                            <p class="text-[11px] text-zinc-400 mt-2">You're receiving this because you're a portfolio operator at goautonomous.</p>
+                            <div class="mt-2 text-[11px] text-zinc-400"><a href="#" class="underline hover:text-zinc-600">Unsubscribe</a><span class="mx-1">·</span><a href="#" class="underline hover:text-zinc-600">Manage preferences</a></div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

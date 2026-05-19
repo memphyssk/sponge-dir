@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    /* Node/Vite config environment */
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+
+    /* Strict type-checking */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+
+    /* Module interop */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    /* Composite project support for Vite */
+    "composite": true,
+    "noEmit": false,
+    "outDir": "node_modules/.tmp/tsconfig-node",
+    "skipLibCheck": true
+  },
+  "include": ["vite.config.ts", "playwright.config.ts", "vitest.setup.ts"],
+  "exclude": ["node_modules"]
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "__schemaVersion": 2,
+    "createdAt": "2026-01-05T00:00:00.000Z",
+    "id": "aa000001-1111-4111-8111-111111111111",
+    "metadata": {},
+    "name": "Northfield Ops",
+    "ownerId": "aa000001-0001-4001-8001-000000000001",
+    "status": "active",
+    "tags": [],
+    "trajectory": "accelerating",
+    "type": "account",
+    "updatedAt": "2026-02-10T00:00:00.000Z"
+  },
+  {
+    "__schemaVersion": 2,
+    "createdAt": "2026-01-12T00:00:00.000Z",
+    "id": "aa000002-2222-4222-8222-222222222222",
+    "metadata": {},
+    "name": "Clearway Group",
+    "ownerId": "aa000002-0002-4002-8002-000000000002",
+    "status": "active",
+    "tags": [],
+    "trajectory": "stable",
+    "type": "project",
+    "updatedAt": "2026-02-14T00:00:00.000Z"
+  },
+  {
+    "__schemaVersion": 2,
+    "createdAt": "2026-01-20T00:00:00.000Z",
+    "id": "aa000003-3333-4333-8333-333333333333",
+    "metadata": {},
+    "name": "Vantage Partners",
+    "ownerId": "aa000001-0001-4001-8001-000000000001",
+    "status": "active",
+    "tags": [],
+    "trajectory": "accelerating",
+    "type": "deal",
+    "updatedAt": "2026-02-18T00:00:00.000Z"
+  }
+]

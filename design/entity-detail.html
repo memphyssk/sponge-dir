@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased bg-[#F9F9F8] text-zinc-900 selection:bg-zinc-200">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardinal Air Systems · Entity Detail</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script>
+        tailwind.config = {
+            theme: { extend: { fontFamily: { sans: ['Satoshi', 'sans-serif'] }, colors: { brand: { bg: '#F9F9F8', border: '#E8E8E6' } } } }
+        }
+    </script>
+    <style>
+        body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        .interactive-card { transition: transform 0.1s cubic-bezier(0.175, 0.885, 0.32, 1.275), border-color 0.2s ease; }
+        .interactive-card:active { transform: scale(0.995); }
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #d4d4d8; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #a1a1aa; }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-stagger > * { opacity: 0; animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        .animate-stagger > *:nth-child(1) { animation-delay: 0.05s; } .animate-stagger > *:nth-child(2) { animation-delay: 0.1s; }
+        .animate-stagger > *:nth-child(3) { animation-delay: 0.15s; } .animate-stagger > *:nth-child(4) { animation-delay: 0.2s; }
+        .animate-stagger > *:nth-child(5) { animation-delay: 0.25s; }
+    </style>
+</head>
+<body class="min-h-[100dvh] flex flex-col">
+    <main class="max-w-[1280px] w-full mx-auto px-6 md:px-10 py-8 flex-1">
+        <a href="#" class="inline-flex items-center gap-1.5 text-[12px] font-medium text-zinc-500 hover:text-zinc-900 transition-colors mb-6 group"><i class="ph ph-arrow-left group-hover:-translate-x-0.5 transition-transform duration-200"></i>Portfolio</a>
+        <header class="flex flex-col md:flex-row justify-between items-start gap-4">
+            <div class="flex flex-col">
+                <div class="flex items-center gap-3">
+                    <h1 class="text-2xl md:text-3xl font-semibold tracking-tight text-zinc-900 leading-none">Cardinal Air Systems</h1>
+                    <span class="inline-flex items-center px-1.5 py-[3px] rounded bg-red-50/80 text-red-700 ring-1 ring-inset ring-red-100 text-[10px] md:text-[11px] uppercase tracking-widest font-semibold leading-none self-center translate-y-[1px]">At-risk</span>
+                </div>
+                <p class="mt-2 text-[13px] text-zinc-500 font-medium tracking-wide flex items-center flex-wrap gap-x-1">Acquired Q2 2024 <span class="text-zinc-300">·</span> Maya Chen <span class="text-zinc-300">·</span> GM <span class="text-zinc-300">·</span> Integration phase 2 of 4 <span class="text-zinc-300">·</span> 14 active tasks</p>
+            </div>
+            <div class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-white shadow-[0_1px_2px_rgba(0,0,0,0.02)] border border-[#E8E8E6] self-start"><i class="ph-fill ph-caret-down text-red-600/80 text-[12px]"></i><span class="text-[11px] uppercase tracking-widest font-semibold text-red-600/80">Slipping</span></div>
+        </header>
+        <nav class="mt-8 border-b border-[#E8E8E6] flex gap-6 overflow-x-auto hide-scrollbar">
+            <a href="#" class="relative pb-3 text-base text-zinc-900 font-medium tracking-tight whitespace-nowrap">Overview<span class="absolute bottom-[-1px] left-0 w-full h-[2px] bg-zinc-900"></span></a>
+            <a href="#" class="relative pb-3 text-base text-zinc-500 hover:text-zinc-900 transition-colors font-medium whitespace-nowrap">Recent exhaust</a>
+            <a href="#" class="relative pb-3 text-base text-zinc-500 hover:text-zinc-900 transition-colors font-medium whitespace-nowrap">Open tasks</a>
+            <a href="#" class="relative pb-3 text-base text-zinc-500 hover:text-zinc-900 transition-colors font-medium whitespace-nowrap">Risks</a>
+            <a href="#" class="relative pb-3 text-base text-zinc-500 hover:text-zinc-900 transition-colors font-medium whitespace-nowrap">Decisions</a>
+        </nav>
+        <div class="mt-8 grid grid-cols-1 lg:grid-cols-[65fr_35fr] gap-10 md:gap-12 pb-16">
+            <div class="space-y-12">
+                <section>
+                    <h2 class="text-[11px] uppercase tracking-widest font-semibold text-zinc-400 mb-5 relative inline-flex items-center gap-2"><span class="w-[3px] h-[3px] rounded-full bg-zinc-400"></span>Recent activity</h2>
+                    <div class="flex flex-col gap-5 animate-stagger relative before:content-[''] before:absolute before:left-[1px] before:top-2 before:bottom-2 before:w-[1px] before:bg-zinc-100 pl-4">
+                        <div class="relative before:content-[''] before:absolute before:-left-[18.5px] before:top-2 before:w-[6px] before:h-[6px] before:rounded-full before:bg-red-400 before:ring-4 before:ring-[#F9F9F8]"><p class="text-[13px] text-zinc-800 leading-snug font-medium"><span class="text-red-700/90 bg-red-50/50 px-1 py-0.5 rounded-sm">Risk surfaced:</span> Q3 EBITDA target behind — Gmail</p><p class="text-[11px] font-medium tracking-wide text-zinc-400 mt-1">2h ago</p></div>
+                        <div class="relative before:content-[''] before:absolute before:-left-[18.5px] before:top-2 before:w-[6px] before:h-[6px] before:rounded-full before:bg-zinc-300 before:ring-4 before:ring-[#F9F9F8]"><p class="text-[13px] text-zinc-800 leading-snug">Maya commented on integration-synergies thread</p><p class="text-[11px] font-medium tracking-wide text-zinc-400 mt-1">5h ago</p></div>
+                        <div class="relative before:content-[''] before:absolute before:-left-[18.5px] before:top-2 before:w-[6px] before:h-[6px] before:rounded-full before:bg-zinc-300 before:ring-4 before:ring-[#F9F9F8]"><p class="text-[13px] text-zinc-800 leading-snug">Task assigned to Devon: 'draft Q3 board update'</p><p class="text-[11px] font-medium tracking-wide text-zinc-400 mt-1">1d ago</p></div>
+                        <div class="relative before:content-[''] before:absolute before:-left-[18.5px] before:top-2 before:w-[6px] before:h-[6px] before:rounded-full before:bg-zinc-300 before:ring-4 before:ring-[#F9F9F8]"><p class="text-[13px] text-zinc-800 leading-snug">Decision recorded: 'delay phase-2 milestone by 2 weeks'</p><p class="text-[11px] font-medium tracking-wide text-zinc-400 mt-1">2d ago</p></div>
+                        <div class="relative before:content-[''] before:absolute before:-left-[18.5px] before:top-2 before:w-[6px] before:h-[6px] before:rounded-full before:bg-zinc-300 before:ring-4 before:ring-[#F9F9F8]"><p class="text-[13px] text-zinc-800 leading-snug">Phase-2 milestone shifted from Sep 30 → Oct 14</p><p class="text-[11px] font-medium tracking-wide text-zinc-400 mt-1">2d ago</p></div>
+                    </div>
+                </section>
+                <section>
+                    <h2 class="text-[11px] uppercase tracking-widest font-semibold text-zinc-400 mt-10 mb-5 relative inline-flex items-center gap-2"><span class="w-[3px] h-[3px] rounded-full bg-zinc-400"></span>Recent exhaust</h2>
+                    <div class="flex flex-col gap-3 animate-stagger">
+                        <div class="bg-white border border-[#E8E8E6] rounded-lg p-5 shadow-[0_2px_8px_rgba(0,0,0,0.01)] interactive-card hover:border-zinc-300 cursor-default"><p class="text-[13px] text-zinc-600 leading-relaxed italic pr-4">"We're behind on the EBITDA target for Q3, the integration synergies haven't landed yet"</p><div class="flex items-center gap-1.5 mt-4 pt-4 border-t border-zinc-100/80"><i class="ph ph-envelope-simple text-zinc-400 text-[14px]"></i><span class="text-[11px] font-medium tracking-wide text-zinc-400">Gmail · 2h ago</span></div></div>
+                        <div class="bg-white border border-[#E8E8E6] rounded-lg p-5 shadow-[0_2px_8px_rgba(0,0,0,0.01)] interactive-card hover:border-zinc-300 cursor-default"><p class="text-[13px] text-zinc-600 leading-relaxed italic pr-4">"Need to re-baseline the integration plan with Devon by Friday"</p><div class="flex items-center gap-1.5 mt-4 pt-4 border-t border-zinc-100/80"><i class="ph ph-slack-logo text-zinc-400 text-[14px]"></i><span class="text-[11px] font-medium tracking-wide text-zinc-400">Slack #cardinal-leadership · 1d ago</span></div></div>
+                        <div class="bg-white border border-[#E8E8E6] rounded-lg p-5 shadow-[0_2px_8px_rgba(0,0,0,0.01)] interactive-card hover:border-zinc-300 cursor-default"><p class="text-[13px] text-zinc-600 leading-relaxed italic pr-4">"Customer #3 (HVAC commercial) has signaled they may not renew — meeting requested for Tuesday"</p><div class="flex items-center gap-1.5 mt-4 pt-4 border-t border-zinc-100/80"><i class="ph ph-squares-four text-zinc-400 text-[14px]"></i><span class="text-[11px] font-medium tracking-wide text-zinc-400">HubSpot · 2d ago</span></div></div>
+                    </div>
+                </section>
+            </div>
+            <aside class="space-y-10 align-start">
+                <section>
+                    <h2 class="text-[11px] uppercase tracking-widest font-semibold text-zinc-400 mb-4">Owner</h2>
+                    <div class="bg-white border border-[#E8E8E6] rounded-lg p-5 flex items-center gap-4 shadow-[0_2px_8px_rgba(0,0,0,0.01)]"><div class="h-11 w-11 rounded-full bg-zinc-100 border border-zinc-200/60 flex items-center justify-center shrink-0"><span class="text-[14px] font-semibold text-zinc-600 tracking-tight">MC</span></div><div><p class="text-base font-semibold text-zinc-900 leading-tight">Maya Chen</p><p class="text-[13px] text-zinc-500 font-medium">GM</p><p class="text-[11px] text-zinc-400 font-medium tracking-wide mt-1.5 flex items-center gap-1"><i class="ph ph-clock text-[10px]"></i> Last contact 2h ago</p></div></div>
+                </section>
+                <section>
+                    <h2 class="text-[11px] uppercase tracking-widest font-semibold text-zinc-400 mb-4">Key dates</h2>
+                    <ul class="flex flex-col text-[13px]">
+                        <li class="flex justify-between items-center py-2.5 border-b border-[#E8E8E6]/70"><span class="text-zinc-500 font-medium">Acquired</span><span class="text-zinc-900 font-medium">Apr 2024</span></li>
+                        <li class="flex justify-between items-center py-2.5 border-b border-[#E8E8E6]/70"><span class="text-zinc-500 font-medium">Integration phase 2 start</span><span class="text-zinc-900 font-medium">Jul 2024</span></li>
+                        <li class="flex justify-between items-center py-2.5 border-b border-[#E8E8E6]/70"><span class="text-zinc-500 font-medium flex items-center gap-1.5">Phase 2 target close<i class="ph-fill ph-arrow-right text-zinc-300 text-[10px]"></i></span><span class="text-red-700 font-semibold bg-red-50/50 px-1.5 py-0.5 rounded-sm">Oct 14, 2024</span></li>
+                        <li class="flex justify-between items-center py-2.5"><span class="text-zinc-500 font-medium">Phase 3 start</span><span class="text-zinc-500 font-medium italic">Nov 2024 (tentative)</span></li>
+                    </ul>
+                </section>
+                <section>
+                    <h2 class="text-[11px] uppercase tracking-widest font-semibold text-zinc-400 mb-4">Open counts</h2>
+                    <ul class="flex flex-col text-[13px]">
+                        <li class="flex justify-between items-center py-2.5 border-b border-[#E8E8E6]/70"><span class="text-zinc-500 font-medium">Tasks</span><span class="text-zinc-900 font-semibold bg-zinc-100 px-2 py-0.5 rounded-full text-[12px]">14</span></li>
+                        <li class="flex justify-between items-center py-2.5 border-b border-[#E8E8E6]/70"><span class="text-zinc-500 font-medium tracking-tight">Risks</span><span class="text-red-700 font-bold bg-red-100/50 px-2 py-0.5 rounded-full text-[12px]">1</span></li>
+                        <li class="flex justify-between items-center py-2.5 border-b border-[#E8E8E6]/70"><span class="text-zinc-500 font-medium">Decisions pending</span><span class="text-zinc-900 font-semibold bg-zinc-100 px-2 py-0.5 rounded-full text-[12px]">2</span></li>
+                        <li class="flex justify-between items-center py-2.5"><span class="text-zinc-500 font-medium">Exhaust this week</span><span class="text-zinc-500 font-medium text-[12px]">47 items</span></li>
+                    </ul>
+                </section>
+                <section>
+                    <h2 class="text-[11px] uppercase tracking-widest font-semibold text-zinc-400 mb-4">Integration sources</h2>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="inline-flex items-center gap-1.5 text-[11px] font-medium text-zinc-600 bg-white border border-[#E8E8E6] rounded shadow-sm px-2.5 py-1.5"><i class="ph ph-slack-logo text-[13px] text-zinc-400"></i> Slack #cardinal-*</span>
+                        <span class="inline-flex items-center gap-1.5 text-[11px] font-medium text-zinc-600 bg-white border border-[#E8E8E6] rounded shadow-sm px-2.5 py-1.5"><i class="ph ph-envelope-simple text-[13px] text-zinc-400"></i> Gmail</span>
+                        <span class="inline-flex items-center gap-1.5 text-[11px] font-medium text-zinc-600 bg-white border border-[#E8E8E6] rounded shadow-sm px-2.5 py-1.5"><i class="ph ph-squares-four text-[13px] text-zinc-400"></i> HubSpot</span>
+                        <span class="inline-flex items-center gap-1.5 text-[11px] font-medium text-zinc-600 bg-white border border-[#E8E8E6] rounded shadow-sm px-2.5 py-1.5"><i class="ph ph-kanban text-[13px] text-zinc-400"></i> Linear</span>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>

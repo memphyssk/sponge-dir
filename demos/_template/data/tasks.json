@@ -1,0 +1,16 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "f0000000-0000-0000-0000-000000000001",
+    "entityId": "a0000000-0000-0000-0000-000000000001",
+    "title": "Template Task — replace with real task title",
+    "description": "Describe the specific action required. Tasks are the write-side of Sponge: concrete work items routed to the right owner.",
+    "status": "todo",
+    "priority": "high",
+    "assigneeId": "b0000000-0000-0000-0000-000000000001",
+    "dueAt": "2026-01-10T17:00:00.000Z",
+    "createdAt": "2026-01-03T00:00:00.000Z",
+    "updatedAt": "2026-01-03T00:00:00.000Z",
+    "tags": ["template", "example"]
+  }
+]

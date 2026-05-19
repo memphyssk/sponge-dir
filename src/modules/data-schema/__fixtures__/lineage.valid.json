@@ -1,0 +1,11 @@
+{
+  "__schemaVersion": 2,
+  "id": "f6a7b8c9-d0e1-2345-f012-456789012345",
+  "fromEntityId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "toEntityId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "relationshipType": "spawned",
+  "sourceArtifactKind": "decision",
+  "sourceArtifactId": "e5f6a7b8-c9d0-1234-ef01-345678901234",
+  "description": "Technical deep-dive decision spawned the integration spec task.",
+  "createdAt": "2026-05-08T17:01:00.000Z"
+}

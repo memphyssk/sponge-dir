@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sponge Demo - Process Kickoff</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script>
+        tailwind.config = { theme: { extend: { fontFamily: { sans: ['Satoshi', 'sans-serif'] }, colors: { sponge: { bg: '#F9F9F8', border: '#E8E8E6' } } } } }
+    </script>
+    <style>
+        body { background-color: #F9F9F8; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        .struct-card { background-color: #ffffff; border: 1px solid #E8E8E6; border-radius: 0.5rem; }
+        .interactable { transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="min-h-[100dvh] text-zinc-900 selection:bg-zinc-200">
+    <main class="w-full max-w-[1280px] mx-auto px-6 md:px-10 py-8 lg:py-12">
+        <header class="flex items-start justify-between w-full mb-10 border-b border-sponge-border pb-6">
+            <div>
+                <h1 class="text-[24px] font-semibold tracking-tight text-zinc-900 leading-none">Kick off process</h1>
+                <p class="text-[14px] text-zinc-500 mt-2 font-medium">Apply a playbook to multiple entities at once · <span class="text-zinc-400 font-normal">4 playbooks available</span></p>
+            </div>
+            <div class="h-8 w-8 rounded-full bg-zinc-200 flex items-center justify-center border border-zinc-300"><span class="text-[11px] font-bold text-zinc-700 tracking-wider">MC</span></div>
+        </header>
+        <section class="mb-10 w-full animate-[fadeIn_0.3s_0.1s_both]">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                <div class="struct-card p-4 interactable cursor-pointer border-zinc-900 ring-1 ring-inset ring-zinc-900 relative">
+                    <div class="absolute top-4 right-4 h-[6px] w-[6px] rounded-full bg-zinc-900"></div>
+                    <span class="block text-[10px] font-semibold uppercase tracking-widest text-zinc-400 mb-3">Playbook</span>
+                    <h3 class="text-[15px] font-semibold tracking-tight text-zinc-900 mb-1">Integration Phase 2</h3>
+                    <p class="text-[11px] font-medium text-zinc-500">4 phases · ~10 weeks</p>
+                </div>
+                <div class="struct-card p-4 interactable cursor-pointer hover:border-zinc-300 group"><span class="block text-[10px] font-semibold uppercase tracking-widest text-zinc-400 mb-3">Playbook</span><h3 class="text-[15px] font-medium tracking-tight text-zinc-700 group-hover:text-zinc-900 transition-colors mb-1">Rollout Steering</h3><p class="text-[11px] font-medium text-zinc-400">6 phases · ~6 months</p></div>
+                <div class="struct-card p-4 interactable cursor-pointer hover:border-zinc-300 group"><span class="block text-[10px] font-semibold uppercase tracking-widest text-zinc-400 mb-3">Playbook</span><h3 class="text-[15px] font-medium tracking-tight text-zinc-700 group-hover:text-zinc-900 transition-colors mb-1">QBR Prep</h3><p class="text-[11px] font-medium text-zinc-400">3 phases · ~3 weeks</p></div>
+                <div class="struct-card p-4 interactable cursor-pointer hover:border-zinc-300 group"><span class="block text-[10px] font-semibold uppercase tracking-widest text-zinc-400 mb-3">Playbook</span><h3 class="text-[15px] font-medium tracking-tight text-zinc-700 group-hover:text-zinc-900 transition-colors mb-1">Recurring Review</h3><p class="text-[11px] font-medium text-zinc-400">2 phases · monthly cadence</p></div>
+            </div>
+        </section>
+        <section class="mb-12">
+            <div class="struct-card p-6 md:p-8 relative overflow-hidden">
+                <span class="block text-[11px] font-bold uppercase tracking-widest text-zinc-400 mb-8">Integration Phase 2 &mdash; Preview</span>
+                <div class="relative w-full no-scrollbar overflow-x-auto pb-4 -mb-4">
+                    <div class="min-w-[600px] flex justify-between relative mt-2 pt-2">
+                        <div class="absolute top-[8px] left-[5%] right-[5%] h-[1px] border-t border-dashed border-zinc-300 z-0"></div>
+                        <div class="flex flex-col items-center w-1/4 relative z-10"><div class="h-[14px] w-[14px] bg-white border-[3px] border-zinc-900 rounded-full mb-3"></div><h4 class="text-[12px] font-medium text-zinc-900 mb-1 max-w-[130px] text-center leading-snug">Week 1-2</h4><p class="text-[11px] text-zinc-500 text-center max-w-[140px] leading-relaxed">Kickoff + intro to integration committee</p></div>
+                        <div class="flex flex-col items-center w-1/4 relative z-10"><div class="h-[14px] w-[14px] bg-white border-2 border-zinc-300 rounded-full mb-3"></div><h4 class="text-[12px] font-medium text-zinc-700 mb-1 max-w-[130px] text-center leading-snug">Week 3-5</h4><p class="text-[11px] text-zinc-400 text-center max-w-[140px] leading-relaxed">Systems integration (HRIS, payroll, accounting)</p></div>
+                        <div class="flex flex-col items-center w-1/4 relative z-10"><div class="h-[14px] w-[14px] bg-white border-2 border-zinc-300 rounded-full mb-3"></div><h4 class="text-[12px] font-medium text-zinc-700 mb-1 max-w-[130px] text-center leading-snug">Week 6-8</h4><p class="text-[11px] text-zinc-400 text-center max-w-[140px] leading-relaxed">Customer + supplier communication</p></div>
+                        <div class="flex flex-col items-center w-1/4 relative z-10"><div class="h-[14px] w-[14px] bg-white border-2 border-zinc-300 rounded-full mb-3"></div><h4 class="text-[12px] font-medium text-zinc-700 mb-1 max-w-[130px] text-center leading-snug">Week 9-10</h4><p class="text-[11px] text-zinc-400 text-center max-w-[140px] leading-relaxed">Phase-2 review + phase-3 kickoff</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="grid grid-cols-1 lg:grid-cols-[62%_38%] gap-10 lg:gap-12">
+            <div>
+                <span class="block text-[11px] font-bold uppercase tracking-widest text-zinc-400 mb-4">Apply to entities</span>
+                <div class="flex flex-col gap-2">
+                    <label class="struct-card px-4 py-3 cursor-pointer hover:bg-zinc-50 transition-colors flex items-center justify-between"><div class="flex items-center gap-3 w-full"><div class="h-4 w-4 bg-zinc-900 rounded-[3px] flex items-center justify-center text-white shrink-0"><i class="ph-bold ph-check text-[10px]"></i></div><span class="text-[13px] font-semibold text-zinc-900 w-[200px]">Bayou Boiler Works</span><div class="px-2 py-0.5 rounded bg-zinc-100 border border-zinc-200/60 hidden sm:flex items-center text-[10px] font-medium text-zinc-600">Active</div><span class="ml-auto text-[11px] text-zinc-500 pr-1">Currently in Phase 1</span></div></label>
+                    <label class="struct-card px-4 py-3 cursor-pointer hover:bg-zinc-50 transition-colors flex items-center justify-between"><div class="flex items-center gap-3 w-full"><div class="h-4 w-4 bg-zinc-900 rounded-[3px] flex items-center justify-center text-white shrink-0"><i class="ph-bold ph-check text-[10px]"></i></div><span class="text-[13px] font-semibold text-zinc-900 w-[200px]">Brightline Industrial</span><div class="px-2 py-0.5 rounded bg-zinc-100 border border-zinc-200/60 hidden sm:flex items-center text-[10px] font-medium text-zinc-600">Active</div><span class="ml-auto text-[11px] text-zinc-500 pr-1">Phase 0 &mdash; not started</span></div></label>
+                    <label class="struct-card px-4 py-3 cursor-pointer hover:bg-zinc-50 transition-colors flex items-center justify-between"><div class="flex items-center gap-3 w-full"><div class="h-4 w-4 bg-zinc-900 rounded-[3px] flex items-center justify-center text-white shrink-0"><i class="ph-bold ph-check text-[10px]"></i></div><span class="text-[13px] font-semibold text-zinc-900 w-[200px]">Riverbend Mechanical</span><div class="px-2 py-0.5 rounded bg-zinc-100 border border-zinc-200/60 hidden sm:flex items-center text-[10px] font-medium text-zinc-600">Active</div><span class="ml-auto text-[11px] text-zinc-500 pr-1">Phase 0 &mdash; not started</span></div></label>
+                    <label class="struct-card px-4 py-3 cursor-pointer hover:bg-zinc-50 transition-colors flex items-center justify-between opacity-90"><div class="flex items-center gap-3 w-full"><div class="h-4 w-4 border border-zinc-300 rounded-[3px] shrink-0"></div><span class="text-[13px] font-medium text-zinc-700 w-[200px]">Magnolia Service Co.</span><div class="px-2 py-0.5 rounded bg-zinc-100 border border-zinc-200/60 hidden sm:flex items-center text-[10px] font-medium text-zinc-500">Active</div><span class="ml-auto text-[11px] text-zinc-400 pr-1">Phase 0 &mdash; not started</span></div></label>
+                    <label class="struct-card px-4 py-3 cursor-pointer hover:bg-zinc-50 transition-colors flex items-center justify-between opacity-90"><div class="flex items-center gap-3 w-full"><div class="h-4 w-4 border border-zinc-300 rounded-[3px] shrink-0"></div><span class="text-[13px] font-medium text-zinc-700 w-[200px]">Iron Triangle HVAC</span><div class="px-2 py-0.5 rounded bg-zinc-100 border border-zinc-200/60 hidden sm:flex items-center text-[10px] font-medium text-zinc-500">Active</div><span class="ml-auto text-[11px] text-zinc-400 pr-1">Already in Phase 3</span></div></label>
+                    <label class="struct-card px-4 py-3 cursor-not-allowed bg-zinc-50/50"><div class="flex items-center gap-3 w-full opacity-60"><div class="h-4 w-4 border border-zinc-300 rounded-[3px] shrink-0"></div><span class="text-[13px] font-medium text-zinc-600 w-[200px]">Pacific Coast Controls</span><div class="px-2 py-0.5 rounded bg-zinc-200/70 border border-zinc-200/60 hidden sm:flex items-center text-[10px] font-medium text-zinc-600">Stalled</div><span class="ml-auto text-[11px] text-zinc-500 pr-1 flex items-center gap-1.5"><i class="ph-fill ph-warning-circle text-[12px]"></i>Cannot start until unblocked</span></div></label>
+                </div>
+            </div>
+            <div>
+                <span class="block text-[11px] font-bold uppercase tracking-widest text-zinc-400 mb-4">Owners per phase</span>
+                <div class="flex flex-col gap-3">
+                    <div class="struct-card h-[44px] px-3 flex items-center justify-between cursor-pointer hover:border-zinc-300 transition-colors"><div class="flex items-center gap-2"><div class="h-[22px] w-[22px] rounded-full bg-zinc-100 border border-zinc-200 flex items-center justify-center"><span class="text-[9px] font-bold text-zinc-600 tracking-wider">MC</span></div><div class="flex flex-col"><span class="text-[11px] text-zinc-400 leading-none mb-0.5 tracking-wide">PHASE 1</span><span class="text-[13px] font-medium text-zinc-800 leading-none">Maya Chen · GM</span></div></div><i class="ph ph-caret-down text-zinc-400 text-[14px]"></i></div>
+                    <div class="struct-card h-[44px] px-3 flex items-center justify-between cursor-pointer hover:border-zinc-300 transition-colors"><div class="flex items-center gap-2"><div class="h-[22px] w-[22px] rounded-full bg-zinc-100 border border-zinc-200 flex items-center justify-center"><span class="text-[9px] font-bold text-zinc-600 tracking-wider">DP</span></div><div class="flex flex-col"><span class="text-[11px] text-zinc-400 leading-none mb-0.5 tracking-wide">PHASE 2</span><span class="text-[13px] font-medium text-zinc-800 leading-none">Devon Patel · Integration Lead</span></div></div><i class="ph ph-caret-down text-zinc-400 text-[14px]"></i></div>
+                    <div class="struct-card h-[44px] px-3 flex items-center justify-between cursor-pointer hover:border-zinc-300 transition-colors"><div class="flex items-center gap-2"><div class="h-[22px] w-[22px] rounded-full bg-zinc-100 border border-zinc-200 flex items-center justify-center"><span class="text-[9px] font-bold text-zinc-600 tracking-wider">SK</span></div><div class="flex flex-col"><span class="text-[11px] text-zinc-400 leading-none mb-0.5 tracking-wide">PHASE 3</span><span class="text-[13px] font-medium text-zinc-800 leading-none">Sarah Kim · GM</span></div></div><i class="ph ph-caret-down text-zinc-400 text-[14px]"></i></div>
+                    <div class="struct-card h-[44px] px-3 flex items-center justify-between cursor-pointer hover:border-zinc-300 transition-colors"><div class="flex items-center gap-2"><div class="h-[22px] w-[22px] rounded-full bg-zinc-100 border border-zinc-200 flex items-center justify-center"><span class="text-[9px] font-bold text-zinc-600 tracking-wider">MC</span></div><div class="flex flex-col"><span class="text-[11px] text-zinc-400 leading-none mb-0.5 tracking-wide">PHASE 4</span><span class="text-[13px] font-medium text-zinc-800 leading-none">Maya Chen · GM</span></div></div><i class="ph ph-caret-down text-zinc-400 text-[14px]"></i></div>
+                </div>
+            </div>
+        </section>
+        <section class="mt-14 pt-6 border-t border-sponge-border flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div class="max-w-xl"><p class="text-[13px] text-zinc-500 leading-relaxed font-medium">Will create <span class="text-zinc-800 font-semibold">4 phases × 3 entities = 12 active tasks</span> across 3 entities, assigning to 3 owners. Estimated completion: <span class="text-zinc-800">Dec 2024</span>.</p></div>
+            <div class="flex flex-col-reverse sm:flex-row items-center gap-3">
+                <button class="text-[13px] font-medium text-zinc-500 hover:text-zinc-900 px-4 py-2.5 transition-colors">Save draft</button>
+                <button class="bg-zinc-900 text-white text-[13px] font-medium px-6 py-2.5 rounded-md hover:bg-zinc-800 transition-colors shadow-sm border border-zinc-900">Kick off process</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

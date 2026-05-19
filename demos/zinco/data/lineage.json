@@ -1,0 +1,13 @@
+[
+  {
+    "__schemaVersion": 2,
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "description": "Causal link from Northfield Ops to Clearway Group.",
+    "fromEntityId": "bb001111-1111-1111-1111-111111111111",
+    "id": "ab0e2d0c-c091-47fd-d629-b306de1df41f",
+    "relationshipType": "derived-from",
+    "sourceArtifactId": "bb001111-1111-1111-1111-111111111111",
+    "sourceArtifactKind": "entity",
+    "toEntityId": "bb002222-2222-2222-2222-222222222222"
+  }
+]

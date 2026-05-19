@@ -1,0 +1,89 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "77777777-0000-0000-0000-000000000001",
+    "name": "Deal — Executive Escalation",
+    "description": "Structured process for escalating a stalled or at-risk deal to executive sponsorship. Spans the AE, CEO/exec, and legal across multiple entities simultaneously.",
+    "applicableEntityTypes": ["deal"],
+    "steps": [
+      {
+        "order": 0,
+        "title": "Identify escalation trigger",
+        "description": "Document the specific block: legal freeze / champion silence / procurement delay.",
+        "ownerRole": "ae",
+        "estimatedDays": 1
+      },
+      {
+        "order": 1,
+        "title": "Brief executive sponsor",
+        "description": "Prepare 1-page brief and secure exec sponsor commitment to make a contact call.",
+        "ownerRole": "ae",
+        "estimatedDays": 2
+      },
+      {
+        "order": 2,
+        "title": "Executive makes contact",
+        "description": "Exec calls/emails counterpart; outcome logged as exhaust in Sponge.",
+        "ownerRole": "ceo",
+        "estimatedDays": 3
+      },
+      {
+        "order": 3,
+        "title": "Unblock gate — confirm resolution",
+        "description": "AE confirms block is resolved or escalation path updated; risk marked mitigated.",
+        "ownerRole": "ae",
+        "estimatedDays": 2
+      }
+    ],
+    "tags": ["escalation", "deal", "executive"],
+    "createdAt": "2026-02-15T09:00:00.000Z",
+    "updatedAt": "2026-05-01T09:00:00.000Z"
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "77777777-0000-0000-0000-000000000002",
+    "name": "Account — Onboarding Sprint",
+    "description": "Multi-entity onboarding process spanning technical integration, training, and go-live across multiple new accounts in parallel. Designed for 3-entity simultaneous kickoff.",
+    "applicableEntityTypes": ["account", "project"],
+    "steps": [
+      {
+        "order": 0,
+        "title": "Technical kickoff",
+        "description": "Deliver API guide; confirm integration prerequisites with customer engineering.",
+        "ownerRole": "solutions-engineer",
+        "estimatedDays": 2
+      },
+      {
+        "order": 1,
+        "title": "Integration build",
+        "description": "Customer builds integration; Sponge AE on standby for async Q&A.",
+        "ownerRole": "ae",
+        "estimatedDays": 5
+      },
+      {
+        "order": 2,
+        "title": "Validation & smoke-test",
+        "description": "Run end-to-end smoke-test against production; sign off on data fidelity checks.",
+        "ownerRole": "solutions-engineer",
+        "estimatedDays": 2
+      },
+      {
+        "order": 3,
+        "title": "Training session",
+        "description": "90-minute live training for end-users; record for async distribution.",
+        "ownerRole": "cs-lead",
+        "estimatedDays": 1
+      },
+      {
+        "order": 4,
+        "title": "Go-live confirmation",
+        "description": "Customer confirms go-live; CS marks account active; entity trajectory set to accelerating.",
+        "ownerRole": "cs-lead",
+        "estimatedDays": 1
+      }
+    ],
+    "tags": ["onboarding", "multi-entity", "account"],
+    "createdAt": "2026-03-01T09:00:00.000Z",
+    "updatedAt": "2026-05-05T09:00:00.000Z"
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "__schemaVersion": 2,
+    "id": "22222222-0000-0000-0000-000000000001",
+    "entityId": "11111111-0000-0000-0000-000000000001",
+    "title": "Legal review delayed — partner freeze",
+    "description": "NovaBridge's outside counsel has a partner-level freeze on new matters until end of month. Contract review is blocked for 12+ business days, threatening Q2 close.",
+    "severity": "critical",
+    "status": "open",
+    "detectedAt": "2026-05-08T07:00:00.000Z",
+    "sourceExhaustIds": ["66666666-0000-0000-0000-000000000001"],
+    "mitigationNotes": "Explore alternative counsel; escalate to CEO for executive sponsor push."
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "22222222-0000-0000-0000-000000000002",
+    "entityId": "11111111-0000-0000-0000-000000000002",
+    "title": "Champion unresponsive — 14-day silence",
+    "description": "VP Clinical Ops has not responded to three follow-up touchpoints over 14 days. Previous response time was under 48 hours. Champion risk is elevated.",
+    "severity": "high",
+    "status": "open",
+    "detectedAt": "2026-05-06T08:00:00.000Z",
+    "sourceExhaustIds": ["66666666-0000-0000-0000-000000000002"],
+    "mitigationNotes": "Route escalation to economic buyer. Request introductory call with CMO."
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "22222222-0000-0000-0000-000000000003",
+    "entityId": "11111111-0000-0000-0000-000000000003",
+    "title": "Scope expansion stalled pending executive sign-off",
+    "description": "The expansion MOU requires C-level approval that has been queued for 6 weeks without a scheduled review. Project is functionally frozen.",
+    "severity": "high",
+    "status": "open",
+    "detectedAt": "2026-03-20T09:00:00.000Z",
+    "sourceExhaustIds": ["66666666-0000-0000-0000-000000000003"],
+    "mitigationNotes": "Escalate to board contact; request interim work authorization."
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "22222222-0000-0000-0000-000000000004",
+    "entityId": "11111111-0000-0000-0000-000000000004",
+    "title": "Data-migration window constraint",
+    "description": "IT freeze window for legacy CRM migration is only 4 hours on Sundays. Risk of incomplete migration if scope grows.",
+    "severity": "medium",
+    "status": "open",
+    "detectedAt": "2026-05-05T09:00:00.000Z",
+    "sourceExhaustIds": []
+  },
+  {
+    "__schemaVersion": 2,
+    "id": "22222222-0000-0000-0000-000000000005",
+    "entityId": "11111111-0000-0000-0000-000000000006",
+    "title": "LP concentration — top LP at 35%",
+    "description": "Single LP represents 35% of committed capital. If they request redemption or reduce follow-on, the fund's deployment capacity is materially impacted.",
+    "severity": "high",
+    "status": "open",
+    "detectedAt": "2026-04-15T09:00:00.000Z",
+    "sourceExhaustIds": ["66666666-0000-0000-0000-000000000006"],
+    "mitigationNotes": "Diversification target set for Q3 close. Secondary LP pipeline in progress."
+  }
+]

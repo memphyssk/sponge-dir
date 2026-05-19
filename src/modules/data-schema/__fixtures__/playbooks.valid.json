@@ -1,0 +1,33 @@
+{
+  "__schemaVersion": 2,
+  "id": "a7b8c9d0-e1f2-3456-0123-567890123456",
+  "name": "Deal — Technical Deep-Dive",
+  "description": "Structured process for running a technical validation with an engineering champion. Ensures all integration questions are answered before moving to legal/procurement.",
+  "applicableEntityTypes": ["deal"],
+  "steps": [
+    {
+      "order": 0,
+      "title": "Send integration spec",
+      "description": "Draft and deliver the integration spec doc tailored to the prospect's stack.",
+      "ownerRole": "ae",
+      "estimatedDays": 2
+    },
+    {
+      "order": 1,
+      "title": "Schedule technical call",
+      "description": "Book 60-minute technical deep-dive with champion + their infra lead.",
+      "ownerRole": "ae",
+      "estimatedDays": 3
+    },
+    {
+      "order": 2,
+      "title": "Capture open technical questions",
+      "description": "Sponge agent logs unanswered questions; AE routes to solutions engineer.",
+      "ownerRole": "solutions-engineer",
+      "estimatedDays": 1
+    }
+  ],
+  "tags": ["sales", "technical-validation"],
+  "createdAt": "2026-03-01T09:00:00.000Z",
+  "updatedAt": "2026-05-01T09:00:00.000Z"
+}

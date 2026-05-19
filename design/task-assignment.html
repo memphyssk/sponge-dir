@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sponge Demo - Task Assignment</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,300,400&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg-base: #F9F9F8; --surface: #FFFFFF; --border-subtle: #E4E4E7; }
+        body { font-family: 'Satoshi', sans-serif; background-color: var(--bg-base); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        .input-surface { box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.01), 0 1px 2px 0 rgba(0, 0, 0, 0.02); transition: border-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.2s cubic-bezier(0.4, 0, 0.2, 1); }
+        .input-surface:focus-within { box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0), 0 0 0 3px rgba(24, 24, 27, 0.05); }
+        @keyframes fadeUp { 0% { opacity: 0; transform: translateY(8px); } 100% { opacity: 1; transform: translateY(0); } }
+        .animate-stagger > * { animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both; }
+        .animate-stagger > *:nth-child(1) { animation-delay: 100ms; } .animate-stagger > *:nth-child(2) { animation-delay: 160ms; }
+        .animate-stagger > *:nth-child(3) { animation-delay: 220ms; } .animate-stagger > *:nth-child(4) { animation-delay: 280ms; }
+        .animate-stagger > *:nth-child(5) { animation-delay: 340ms; }
+        ::-webkit-scrollbar { width: 6px; } ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #D4D4D8; border-radius: 10px; } ::-webkit-scrollbar-thumb:hover { background: #A1A1AA; }
+    </style>
+</head>
+<body class="text-zinc-900 min-h-[100dvh] flex flex-col items-center">
+    <div class="w-full max-w-[1280px] px-4 md:px-8 xl:px-10 py-10 lg:py-16 flex flex-col gap-10">
+        <header class="flex justify-between items-end border-b border-zinc-200 pb-5 w-full animate-stagger">
+            <div class="flex flex-col gap-1.5">
+                <h1 class="text-[28px] leading-none font-medium tracking-tight text-zinc-900">Assign task</h1>
+                <p class="text-[13.5px] text-zinc-500 font-medium tracking-wide">23 in-flight · 4 completed today — last activity 18m ago</p>
+            </div>
+            <div class="w-[34px] h-[34px] rounded-full border border-zinc-200 bg-white flex items-center justify-center text-[11px] font-semibold tracking-wider text-zinc-600 shadow-sm shrink-0 hover:bg-zinc-50 transition-colors cursor-pointer" title="Maya Chen">MC</div>
+        </header>
+        <main class="flex flex-col lg:flex-row gap-12 xl:gap-16 w-full items-start">
+            <section class="w-full lg:flex-[0_0_63%] flex flex-col gap-8 animate-stagger" style="animation-delay: 150ms;">
+                <div class="flex flex-col gap-2">
+                    <label class="text-[11.5px] font-semibold tracking-[0.06em] uppercase text-zinc-400">Task</label>
+                    <textarea class="w-full min-h-[120px] bg-white border border-zinc-200 rounded-lg p-4 text-[15px] leading-relaxed text-zinc-900 focus:outline-none focus:border-zinc-400 resize-none input-surface" spellcheck="false">Draft a Q3 board update for Cardinal Air Systems — focus on EBITDA recovery plan and revised phase-2 timeline. Distribute to the integration committee by Thursday.</textarea>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                    <button class="group flex items-center justify-between h-[48px] px-4 bg-white border border-zinc-200 rounded-lg hover:border-zinc-300 hover:bg-zinc-50/50 transition-all text-left shadow-[0_1px_2px_rgba(0,0,0,0.01)] focus:outline-none focus:ring-2 focus:ring-zinc-900/10">
+                        <div class="flex items-center gap-3 overflow-hidden"><div class="w-6 h-6 rounded-full bg-zinc-100 flex items-center justify-center text-[10px] font-bold tracking-wider text-zinc-600 shrink-0 uppercase">DP</div><span class="text-[13.5px] truncate pt-px"><span class="font-medium text-zinc-900">Devon Patel</span><span class="text-zinc-500"> · Integration Lead</span></span></div>
+                        <i class="ph ph-caret-down text-zinc-400 text-sm group-hover:text-zinc-600 transition-colors shrink-0 ms-2"></i>
+                    </button>
+                    <button class="group flex items-center justify-between h-[48px] px-4 bg-white border border-zinc-200 rounded-lg hover:border-zinc-300 hover:bg-zinc-50/50 transition-all text-left shadow-[0_1px_2px_rgba(0,0,0,0.01)] focus:outline-none focus:ring-2 focus:ring-zinc-900/10">
+                        <div class="flex items-center gap-3 overflow-hidden"><span class="w-1.5 h-1.5 rounded-full bg-[#EF4444] shrink-0 box-content border-2 border-red-100"></span><span class="text-[13.5px] font-medium text-zinc-900 truncate pt-px">Cardinal Air Systems</span></div>
+                        <i class="ph ph-caret-down text-zinc-400 text-sm group-hover:text-zinc-600 transition-colors shrink-0 ms-2"></i>
+                    </button>
+                    <button class="group flex items-center justify-between h-[48px] px-4 bg-white border border-zinc-200 rounded-lg hover:border-zinc-300 hover:bg-zinc-50/50 transition-all text-left shadow-[0_1px_2px_rgba(0,0,0,0.01)] focus:outline-none focus:ring-2 focus:ring-zinc-900/10">
+                        <div class="flex items-center gap-3 overflow-hidden"><i class="ph ph-calendar-blank text-zinc-400 text-base"></i><span class="text-[13.5px] font-medium text-zinc-900 truncate pt-px">Thu Oct 24</span></div>
+                        <i class="ph ph-caret-down text-zinc-400 text-sm group-hover:text-zinc-600 transition-colors shrink-0 ms-2"></i>
+                    </button>
+                    <button class="group flex items-center justify-between h-[48px] px-4 bg-white border border-zinc-200 rounded-lg hover:border-zinc-300 hover:bg-zinc-50/50 transition-all text-left shadow-[0_1px_2px_rgba(0,0,0,0.01)] focus:outline-none focus:ring-2 focus:ring-zinc-900/10">
+                        <div class="flex items-center gap-3 overflow-hidden"><span class="w-[5px] h-[5px] rounded-full bg-zinc-700 shrink-0"></span><span class="text-[13.5px] font-medium text-zinc-900 truncate pt-px">Standard priority</span></div>
+                        <i class="ph ph-caret-down text-zinc-400 text-sm group-hover:text-zinc-600 transition-colors shrink-0 ms-2"></i>
+                    </button>
+                </div>
+                <div class="mt-2 flex flex-col gap-3">
+                    <div class="flex items-center gap-2"><i class="ph-fill ph-sparkle text-zinc-400/80 text-[13px]"></i><span class="text-[12px] font-medium text-zinc-500 tracking-wide">Context — auto-attached from recent exhaust on Cardinal Air Systems</span></div>
+                    <div class="bg-white border border-zinc-200 rounded-lg p-6 shadow-[0_2px_8px_-2px_rgba(0,0,0,0.02)] relative overflow-hidden group/docket">
+                        <div class="absolute left-6 top-7 bottom-6 w-[1px] bg-zinc-100"></div>
+                        <div class="flex flex-col gap-6 relative">
+                            <div class="relative pl-5 group/item"><div class="absolute left-[-2px] top-[7px] w-1.5 h-1.5 bg-zinc-300 rounded-full ring-4 ring-white group-hover/item:bg-zinc-400 transition-colors"></div><p class="text-[14px] italic text-zinc-600 leading-relaxed max-w-[95%]">"We're behind on the EBITDA target for Q3, the integration synergies haven't landed yet"</p><div class="flex items-center gap-2 mt-2"><i class="ph ph-envelope-simple text-zinc-400 text-sm"></i><span class="text-[11.5px] font-medium text-zinc-400 tracking-wide">Gmail thread "Q3 sync — Cardinal" · 2h ago</span></div></div>
+                            <div class="relative pl-5 group/item"><div class="absolute left-[-2px] top-[7px] w-1.5 h-1.5 bg-zinc-300 rounded-full ring-4 ring-white group-hover/item:bg-zinc-400 transition-colors"></div><p class="text-[14px] italic text-zinc-600 leading-relaxed max-w-[95%]">"Phase-2 milestone shifted from Sep 30 → Oct 14, need new board materials"</p><div class="flex items-center gap-2 mt-2"><i class="ph ph-gavel text-zinc-400 text-sm"></i><span class="text-[11.5px] font-medium text-zinc-400 tracking-wide">Decision recorded · 2d ago</span></div></div>
+                            <div class="relative pl-5 group/item"><div class="absolute left-[-2px] top-[7px] w-1.5 h-1.5 bg-zinc-300 rounded-full ring-4 ring-white group-hover/item:bg-zinc-400 transition-colors"></div><p class="text-[14px] italic text-zinc-600 leading-relaxed max-w-[95%]">"Customer #3 (HVAC commercial) signaled they may not renew"</p><div class="flex items-center gap-2 mt-2"><i class="ph ph-squares-four text-zinc-400 text-sm"></i><span class="text-[11.5px] font-medium text-zinc-400 tracking-wide">HubSpot · 2d ago</span></div></div>
+                        </div>
+                        <div class="mt-6 pt-5 border-t border-zinc-100 flex relative z-10 w-max"><button class="text-[12.5px] font-medium text-zinc-500 hover:text-zinc-900 transition-colors flex items-center gap-1.5 outline-none focus-visible:ring-2 focus-visible:ring-zinc-900/20 rounded"><i class="ph ph-plus text-[14px]"></i> attach more exhaust</button></div>
+                    </div>
+                </div>
+                <div class="flex justify-end items-center gap-3 pt-4 pb-8 border-t border-zinc-200">
+                    <button class="px-5 py-[10px] text-[13.5px] font-medium text-zinc-500 hover:text-zinc-900 transition-colors bg-transparent border-0 outline-none">Save draft</button>
+                    <button class="px-6 py-[10px] text-[13.5px] font-medium bg-zinc-900 text-white rounded-[6px] hover:bg-zinc-800 active:scale-[0.98] transition-all shadow-[0_2px_4px_-1px_rgba(0,0,0,0.1)] outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-zinc-900">Assign task</button>
+                </div>
+            </section>
+            <aside class="w-full lg:flex-[0_0_32%] flex flex-col gap-4 sticky top-12 pb-16">
+                <h2 class="text-[11.5px] font-semibold tracking-[0.06em] uppercase text-zinc-400 ml-1">Recent assigned</h2>
+                <div class="flex flex-col gap-3 animate-stagger" style="animation-delay: 250ms;">
+                    <div class="bg-white border border-zinc-200 rounded-lg p-4 flex flex-col gap-2.5 shadow-[0_1px_2px_rgba(0,0,0,0.01)] hover:border-zinc-300 transition-colors cursor-default"><div class="flex justify-between items-center"><div class="flex items-center gap-2 max-w-[70%]"><span class="w-1.5 h-1.5 rounded-full bg-[#EF4444] shrink-0"></span><span class="text-[13px] font-semibold text-zinc-900 truncate">Cardinal Air Systems</span></div><span class="text-[11px] font-medium text-zinc-400 shrink-0">18m ago</span></div><p class="text-[13px] text-zinc-600 leading-[1.4] line-clamp-2">"Schedule Q3 review with portfolio committee"</p><div class="flex items-center justify-between pt-1.5 mt-1 border-t border-zinc-50"><div class="flex items-center gap-1.5"><span class="w-[18px] h-[18px] rounded-full bg-zinc-100 flex items-center justify-center text-[8px] font-bold tracking-wider text-zinc-600 uppercase">DP</span><span class="text-[12px] font-medium text-zinc-500">Devon</span></div><div class="flex items-center gap-2"><i class="ph ph-arrow-right text-zinc-300 text-[12px]"></i><span class="px-2 py-0.5 rounded-[4px] bg-zinc-100 text-zinc-700 text-[9px] font-bold tracking-wider uppercase">In Progress</span></div></div></div>
+                    <div class="bg-white border border-zinc-200 rounded-lg p-4 flex flex-col gap-2.5 shadow-[0_1px_2px_rgba(0,0,0,0.01)] hover:border-zinc-300 transition-colors cursor-default"><div class="flex justify-between items-center"><div class="flex items-center gap-2 max-w-[70%]"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0"></span><span class="text-[13px] font-semibold text-zinc-900 truncate">Brightline Industrial</span></div><span class="text-[11px] font-medium text-zinc-400 shrink-0">1h ago</span></div><p class="text-[13px] text-zinc-600 leading-[1.4] line-clamp-2">"Finalize Monday pricing rollout brief"</p><div class="flex items-center justify-between pt-1.5 mt-1 border-t border-zinc-50"><div class="flex items-center gap-1.5"><span class="w-[18px] h-[18px] rounded-full bg-zinc-100 flex items-center justify-center text-[8px] font-bold tracking-wider text-zinc-600 uppercase">SK</span><span class="text-[12px] font-medium text-zinc-500">Sarah</span></div><div class="flex items-center gap-2"><i class="ph ph-arrow-right text-zinc-300 text-[12px]"></i><span class="px-2 py-0.5 rounded-[4px] bg-zinc-100 text-zinc-700 text-[9px] font-bold tracking-wider uppercase">In Progress</span></div></div></div>
+                    <div class="bg-white border border-zinc-200 rounded-lg p-4 flex flex-col gap-2.5 shadow-[0_1px_2px_rgba(0,0,0,0.01)] hover:border-zinc-300 transition-colors cursor-default"><div class="flex justify-between items-center"><div class="flex items-center gap-2 max-w-[70%]"><span class="w-1.5 h-1.5 rounded-full bg-zinc-400 shrink-0"></span><span class="text-[13px] font-semibold text-zinc-900 truncate">Bayou Boiler Works</span></div><span class="text-[11px] font-medium text-zinc-400 shrink-0">3h ago</span></div><p class="text-[13px] text-zinc-600 leading-[1.4] line-clamp-2">"Confirm payroll-migration sign-off"</p><div class="flex items-center justify-between pt-1.5 mt-1 border-t border-zinc-50"><div class="flex items-center gap-1.5"><span class="w-[18px] h-[18px] rounded-full bg-zinc-100 flex items-center justify-center text-[8px] font-bold tracking-wider text-zinc-600 uppercase">SK</span><span class="text-[12px] font-medium text-zinc-500">Sarah</span></div><div class="flex items-center gap-2"><i class="ph ph-arrow-right text-zinc-300 text-[12px]"></i><span class="px-2 py-0.5 rounded-[4px] bg-[#ECFDF5] text-[#047857] border border-[#D1FAE5] text-[9px] font-bold tracking-wider uppercase">Completed</span></div></div></div>
+                    <div class="bg-white border border-zinc-200 rounded-lg p-4 flex flex-col gap-2.5 shadow-[0_1px_2px_rgba(0,0,0,0.01)] hover:border-zinc-300 transition-colors cursor-default"><div class="flex justify-between items-center"><div class="flex items-center gap-2 max-w-[70%]"><span class="w-1.5 h-1.5 rounded-full bg-amber-500 shrink-0"></span><span class="text-[13px] font-semibold text-zinc-900 truncate">Riverbend Mechanical</span></div><span class="text-[11px] font-medium text-zinc-400 shrink-0">6h ago</span></div><p class="text-[13px] text-zinc-600 leading-[1.4] line-clamp-2">"Onboarding kit for two new commercial accounts"</p><div class="flex items-center justify-between pt-1.5 mt-1 border-t border-zinc-50"><div class="flex items-center gap-1.5"><span class="w-[18px] h-[18px] rounded-full bg-zinc-100 flex items-center justify-center text-[8px] font-bold tracking-wider text-zinc-600 uppercase">DP</span><span class="text-[12px] font-medium text-zinc-500">Devon</span></div><div class="flex items-center gap-2"><i class="ph ph-arrow-right text-zinc-300 text-[12px]"></i><span class="px-2 py-0.5 rounded-[4px] bg-zinc-100 text-zinc-700 text-[9px] font-bold tracking-wider uppercase">In Progress</span></div></div></div>
+                    <div class="bg-white border border-zinc-200 rounded-lg p-4 flex flex-col gap-2.5 shadow-[0_1px_2px_rgba(0,0,0,0.01)] hover:border-zinc-300 transition-colors cursor-default"><div class="flex justify-between items-center"><div class="flex items-center gap-2 max-w-[70%]"><span class="w-1.5 h-1.5 rounded-full bg-zinc-400 shrink-0"></span><span class="text-[13px] font-semibold text-zinc-900 truncate">Iron Triangle HVAC</span></div><span class="text-[11px] font-medium text-zinc-400 shrink-0">1d ago</span></div><p class="text-[13px] text-zinc-600 leading-[1.4] line-clamp-2">"Renewal letter for top-3 customer"</p><div class="flex items-center justify-between pt-1.5 mt-1 border-t border-zinc-50"><div class="flex items-center gap-1.5"><span class="w-[18px] h-[18px] rounded-full bg-zinc-100 flex items-center justify-center text-[8px] font-bold tracking-wider text-zinc-600 uppercase">MH</span><span class="text-[12px] font-medium text-zinc-500">Marcus</span></div><div class="flex items-center gap-2"><i class="ph ph-arrow-right text-zinc-300 text-[12px]"></i><span class="px-2 py-0.5 rounded-[4px] bg-[#ECFDF5] text-[#047857] border border-[#D1FAE5] text-[9px] font-bold tracking-wider uppercase">Completed</span></div></div></div>
+                </div>
+            </aside>
+        </main>
+    </div>
+</body>
+</html>

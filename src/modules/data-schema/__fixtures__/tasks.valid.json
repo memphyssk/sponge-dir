@@ -1,0 +1,14 @@
+{
+  "__schemaVersion": 2,
+  "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+  "entityId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "title": "Send technical integration spec to GoAutoNomous engineering",
+  "description": "Draft and deliver the data-lineage integration spec doc following discovery call. Include API surface, auth model, and sample payloads.",
+  "status": "in-progress",
+  "priority": "high",
+  "assigneeId": "f0e1d2c3-b4a5-6789-0fed-cba987654321",
+  "dueAt": "2026-05-20T17:00:00.000Z",
+  "createdAt": "2026-05-08T16:00:00.000Z",
+  "updatedAt": "2026-05-10T09:00:00.000Z",
+  "tags": ["follow-up", "technical"]
+}

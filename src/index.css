@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+/*
+ * Geist Mono — self-hosted variable font (public/fonts/; SIL Open Font License 1.1, © Vercel).
+ * The Sponge brand typeface — matches spon.ge (monospace; 700 headings, 400 body).
+ * DESIGN-SYSTEM §2 keeps the 400/500/600/700 scale for dense-data hierarchy (the
+ * "brand-aligned, adapted" decision: brand typeface + product-grade hierarchy).
+ * One @font-face with a weight RANGE maps every weight onto the variable wght axis;
+ * the scalar font-weight only declares which values this face answers, it does NOT
+ * pin the axis — single-variable-rule is the idiomatic fix (same approach as the
+ * Satoshi-Variable rule this replaces).
+ * Do NOT import via @fontsource / pnpm / CDN — vendored only (CSP is font-src 'self').
+ */
+@font-face {
+  font-family: "Geist Mono";
+  src: url("/fonts/GeistMono-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*
+ * Design-system token mapping — source: design/DESIGN-SYSTEM.md
+ * Approach: Tailwind 4 CSS-first via @theme { } — no tailwind.config.ts.
+ * All hex values cited directly from DESIGN-SYSTEM.md § 1 and § 2.
+ */
+@theme {
+  /* ── Neutral zinc palette (§1 Primitive — neutral) ── */
+  --color-zinc-50: #fafafa;
+  --color-zinc-100: #f4f4f5;
+  --color-zinc-200: #e4e4e7;
+  --color-zinc-300: #d4d4d8;
+  --color-zinc-400: #a1a1aa;
+  --color-zinc-500: #71717a;
+  --color-zinc-600: #52525b;
+  --color-zinc-700: #3f3f46;
+  --color-zinc-800: #27272a;
+  --color-zinc-900: #0a0a0a;
+  --color-zinc-950: #000000;
+
+  /* ── Sponge brand (matches spon.ge) ── */
+  --color-brand-yellow: #fcf09d; /* butter-yellow page chrome */
+  --color-brand-ink: #000000; /* pure-black text/borders */
+
+  /* ── UI surface tokens — brand-aligned, adapted ──
+   * Page chrome = brand yellow + dot-grid (set on body); dense data sits on a
+   * crisp white surface so the operating data stays readable on the yellow. */
+  --color-ui-base: #fcf09d; /* page/chrome = brand yellow */
+  --color-ui-surface: #ffffff; /* data cards/rails = white (readable on yellow) */
+  --color-ui-border: #1c1c19; /* strong near-black border (brand) */
+  --color-ui-hover: #f5edcf; /* warm yellow-tint hover (on-brand) */
+
+  /* ── Semantic status — active / success (§1 Semantic) ── */
+  --color-status-active-bg: #ecfdf5;
+  --color-status-active-fg: #047857;
+  --color-status-active-ring: #d1fae5;
+
+  /* ── Semantic status — stalled / warning ── */
+  --color-status-stalled-bg: #fffbeb;
+  --color-status-stalled-fg: #b45309;
+  --color-status-stalled-ring: #fef3c7;
+
+  /* ── Semantic status — at-risk / danger ── */
+  --color-status-risk-bg: #fef2f2;
+  --color-status-risk-fg: #b91c1c;
+  --color-status-risk-ring: #fee2e2;
+
+  /* ── Typography (§2) — Geist Mono is the Sponge brand face (spon.ge) ──
+   * --font-sans is the app-wide token every scene consumes; --font-mono kept
+   * in sync so `font-mono` utilities are also Geist Mono (single typeface). */
+  --font-sans: "Geist Mono", ui-monospace, SFMono-Regular, "SF Mono", monospace;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, "SF Mono", monospace;
+
+  /* ── Radius tokens (§4) — default nudged 4→6 to match spon.ge ── */
+  --radius-sm: 2px;
+  --radius-default: 6px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+/* ── Base layer — Sponge brand chrome (spon.ge: yellow + black dot-grid) ──
+ * The page is brand yellow with the signature subtle black dot-grid; dense
+ * data scenes paint white `bg-ui-surface` cards/rails on top so the operating
+ * data stays readable (the "brand-aligned, adapted" decision). */
+body {
+  background-color: var(--color-brand-yellow);
+  background-image: radial-gradient(circle, rgba(0, 0, 0, 0.18) 0.85px, transparent 0.85px);
+  background-size: 24px 24px;
+  background-attachment: fixed;
+  color: var(--color-zinc-900);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/*
+ * Custom class noted in DESIGN-SYSTEM.md § 8.11 ExhaustSnippet:
+ * "exhaust-quote { font-variant-numeric: tabular-nums }"
+ */
+.exhaust-quote {
+  font-variant-numeric: tabular-nums;
+}

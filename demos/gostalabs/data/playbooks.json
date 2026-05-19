@@ -1,0 +1,38 @@
+[
+  {
+    "__schemaVersion": 2,
+    "applicableEntityTypes": [
+      "deal",
+      "portfolio-company",
+      "project",
+      "account",
+      "other"
+    ],
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "description": "Standard stall-recovery process for gostalabs entities.",
+    "id": "dfb8c6a4-b132-4a22-f169-bee82c47d102",
+    "name": "Stall recovery",
+    "steps": [
+      {
+        "description": "Review recent exhaust for silence or negative sentiment.",
+        "estimatedDays": 1,
+        "order": 1,
+        "ownerRole": "account-manager",
+        "title": "Identify stall signals"
+      },
+      {
+        "description": "Dispatch re-engagement task to the entity owner.",
+        "estimatedDays": 2,
+        "order": 2,
+        "ownerRole": "account-manager",
+        "title": "Schedule re-engagement"
+      }
+    ],
+    "tags": [
+      "stall",
+      "recovery",
+      "gostalabs"
+    ],
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  }
+]
